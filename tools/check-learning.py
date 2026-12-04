@@ -27,7 +27,7 @@ assert round(444*2**(3/12),2)==528.01
 b=next(s for s in m['studies'] if s['id']=='sound528-bozok2026')
 assert 'not significant' in b['metrics'][2]['test'].lower()
 assert 'physicalAcoustics' not in m
-assert m['microdroplets']['streamId']=='860593ea633f94341a2da5e39b8835ce'
+assert m['microdroplets']['streamId']=='485d250a2fcba20e8eb31bbe3b358221'
 assert 'code 133' in m['microdroplets']['stimulus']
 lib=json.loads((D/'learning/index.json').read_text())
 assert len(lib['modules'])==1 and lib['planned'][0]['id']=='002'

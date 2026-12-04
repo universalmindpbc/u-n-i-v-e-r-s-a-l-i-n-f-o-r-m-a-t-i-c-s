@@ -40,12 +40,23 @@
   document.getElementById('show-all').addEventListener('click',()=>filterSystem(''));
 })();
 
-// Keep the microscopy film silent, user-pausable and inactive outside the viewport.
+// Original audio is opt-in; retain playback choices and pause outside the viewport.
 (() => {
   const frame=document.getElementById('micro-player'),button=document.getElementById('micro-toggle');
   if(!frame||!button||typeof window.Stream!=='function')return;
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-  let player,visible=false,userWantsPlay=!reduced.matches;
+  const sound=document.getElementById('micro-sound'),volume=document.getElementById('micro-volume');
+  let player,visible=false,userWantsPlay=!reduced.matches,audioEnabled=false;
+  const paintSound=()=>{
+    const enabled=audioEnabled&&Number(volume.value)>0;
+    sound.querySelector('span').textContent=enabled?'Sound on':'Sound off';
+    sound.setAttribute('aria-label',enabled?'Mute original sound':'Unmute original sound');
+    sound.setAttribute('aria-pressed',String(enabled));
+    sound.querySelector('.micro-audio-waves').toggleAttribute('hidden',!enabled);
+    sound.querySelector('.micro-audio-muted').toggleAttribute('hidden',enabled);
+    volume.parentElement.querySelector('output').textContent=volume.value+'%';
+    if(player){player.muted=!enabled;player.volume=Number(volume.value)/100;}
+  };
   const paint=playing=>{
     button.querySelector('span').textContent=playing?'Pause film':'Play film';
     button.querySelector('.micro-play-icon').toggleAttribute('hidden',playing);
@@ -53,7 +64,7 @@
   };
   const sync=()=>{
     if(!player)return;
-    if(visible&&!document.hidden&&userWantsPlay){player.muted=true;player.play().catch(()=>{userWantsPlay=false;paint(false);});}
+    if(visible&&!document.hidden&&userWantsPlay){paintSound();player.play().catch(()=>{userWantsPlay=false;paint(false);});}
     else{player.pause();paint(false);}
   };
   const init=()=>{
@@ -64,9 +75,11 @@
     player.addEventListener('playing',()=>{frame.parentElement.dataset.ready='true';paint(true);});
     player.addEventListener('pause',()=>paint(false));
     player.addEventListener('error',()=>{frame.parentElement.dataset.ready='false';paint(false);});
-    button.hidden=false;
+    button.hidden=false;sound.hidden=false;volume.parentElement.hidden=false;paintSound();
   };
   button.addEventListener('click',()=>{userWantsPlay=!userWantsPlay;sync();});
+  sound.addEventListener('click',()=>{audioEnabled=!audioEnabled;if(audioEnabled){if(Number(volume.value)===0)volume.value='100';userWantsPlay=true;}paintSound();sync();});
+  volume.addEventListener('input',()=>{audioEnabled=Number(volume.value)>0;paintSound();});
   const observer=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting&&entries[0].intersectionRatio>=.15;frame.parentElement.dataset.inView=String(visible);if(visible)init();sync();},{threshold:.15});
   observer.observe(frame.parentElement);
   document.addEventListener('visibilitychange',sync);
