@@ -1,0 +1,662 @@
+{
+  "schemaVersion": "universal-learning/v1",
+  "id": "001",
+  "slug": "528-hz",
+  "title": "528 Hz",
+  "subtitle": "Sound & human biology.",
+  "reviewedAt": "2026-12-05",
+  "sourceRegister": "/informatics/library-data/528hz-research-register.json",
+  "systems": [
+    {
+      "id": "connection",
+      "title": "Human connection",
+      "text": "Oxytocin is a measured salivary endpoint. Increased felt connection through oxytocin pathways remains a hypothesis."
+    },
+    {
+      "id": "plasticity",
+      "title": "Neuroplasticity markers",
+      "text": "CREB and BDNF relate to signalling and plasticity research. Salivary concentrations do not directly measure changes in the brain."
+    },
+    {
+      "id": "stress",
+      "title": "Stress & anxiety",
+      "text": "Compare psychological scores with cortisol. A questionnaire, a hormone measurement and a clinical outcome answer different questions."
+    },
+    {
+      "id": "autonomic",
+      "title": "Heart & autonomic system",
+      "text": "Pulse, blood pressure and heart-rate variability describe cardiovascular and autonomic responses."
+    },
+    {
+      "id": "emotion",
+      "title": "Emotion & behaviour",
+      "text": "Self-reported emotion, distress scores and facial-emotion models offer distinct views of an intervention."
+    },
+    {
+      "id": "cellular",
+      "title": "Cells & gene expression",
+      "text": "Cell cultures and animals investigate biological responses. They are distinct from human treatment evidence."
+    },
+    {
+      "id": "perception",
+      "title": "Hearing & perception",
+      "text": "Pitch coding and comparative ratings connect the physical stimulus to the listening experience."
+    },
+    {
+      "id": "methods",
+      "title": "Experimental design",
+      "text": "Protocols help distinguish frequency, musical preference, attention and context in a controlled comparison."
+    }
+  ],
+  "studies": [
+    {
+      "id": "src-ae3dc0d94fef",
+      "short": "Akimoto et al. · 2018",
+      "headline": "Five minutes of music.",
+      "system": "connection",
+      "type": "Human experiment",
+      "population": "9 healthy adults",
+      "delivery": "Piano music tuned to A4 = 444 Hz; the same music at A4 = 440 Hz on a separate day.",
+      "duration": "5 minutes",
+      "sourceLabel": "Original full text · Results 3.1; Figures 2 and 4",
+      "sourceURL": "https://www.scirp.org/journal/paperinformation?paperid=87146",
+      "explanation": "Oxytocin almost doubled within five minutes of listening to 528 Hz music. The increase with 440 Hz music was not statistically significant.",
+      "limitation": "Within-condition changes do not establish superiority over 440 Hz. Salivary oxytocin does not measure OXTR expression or felt connection. Nine participants; short follow-up.",
+      "metrics": [
+        {
+          "label": "Salivary oxytocin",
+          "unit": "pg/mL",
+          "values": [
+            {
+              "label": "Before",
+              "value": 37.57
+            },
+            {
+              "label": "After",
+              "value": 73.58
+            }
+          ],
+          "mode": "prepost",
+          "test": "p < 0.038 · within condition",
+          "note": "Mean ± SE: 37.57 ± 1.53 to 73.58 ± 5.04. Measured immediately after listening."
+        },
+        {
+          "label": "Salivary cortisol",
+          "unit": "µg/mL",
+          "values": [
+            {
+              "label": "Before",
+              "value": 0.43
+            },
+            {
+              "label": "After",
+              "value": 0.25
+            }
+          ],
+          "mode": "prepost",
+          "test": "p < 0.011 · within condition",
+          "note": "Mean ± SE: 0.43 ± 0.04 to 0.25 ± 0.02 at 30 minutes. The paper applies a response-lag adjustment. The 440 Hz change was not significant. Unit follows the label printed in original Figure 2. The authors shifted cortisol sampling labels to account for the response delay."
+        }
+      ]
+    },
+    {
+      "id": "sound528-bozok2026",
+      "short": "Bozok et al. · 2026",
+      "headline": "Twenty minutes. Three biomarkers.",
+      "system": "plasticity",
+      "type": "Randomized trial",
+      "population": "162 young adults · 54 per group",
+      "delivery": "Instrumental music labelled 528 Hz or 432 Hz; no-music control.",
+      "duration": "20 minutes",
+      "sourceLabel": "Original full text · Tables 1 and 2",
+      "sourceURL": "https://onlinelibrary.wiley.com/doi/10.1002/brb3.71452",
+      "explanation": "Salivary CREB and GRP78 differed between groups. BDNF was higher than 432 Hz, with no significant difference versus no music in Table 1. Stroop performance did not differ.",
+      "limitation": "Salivary biomarkers do not establish brain neuroplasticity. Audio calibration, masking and baseline sampling are unclear. The abstract and BDNF table differ.",
+      "metrics": [
+        {
+          "label": "CREB",
+          "unit": "ng/mL",
+          "values": [
+            {
+              "label": "No music",
+              "value": 1.14
+            },
+            {
+              "label": "432 Hz",
+              "value": 1.04
+            },
+            {
+              "label": "528 Hz",
+              "value": 1.48
+            }
+          ],
+          "mode": "group",
+          "test": "Omnibus p < 0.001; both pairwise comparisons p < 0.05.",
+          "note": "Means ± SD: 1.14 ± 0.23; 1.04 ± 0.28; 1.48 ± 0.16. Mean-based percentages are descriptive; the reported Kruskal–Wallis/Dunn tests compare ranks."
+        },
+        {
+          "label": "GRP78",
+          "unit": "ng/mL",
+          "values": [
+            {
+              "label": "No music",
+              "value": 0.46
+            },
+            {
+              "label": "432 Hz",
+              "value": 0.51
+            },
+            {
+              "label": "528 Hz",
+              "value": 0.43
+            }
+          ],
+          "mode": "group",
+          "test": "Omnibus p < 0.001; both pairwise comparisons p < 0.05.",
+          "note": "Means ± SD: 0.46 ± 0.07; 0.51 ± 0.08; 0.43 ± 0.06. Mean-based percentages are descriptive; the reported Kruskal–Wallis/Dunn tests compare ranks."
+        },
+        {
+          "label": "BDNF",
+          "unit": "ng/mL",
+          "values": [
+            {
+              "label": "No music",
+              "value": 3.29
+            },
+            {
+              "label": "432 Hz",
+              "value": 2.9
+            },
+            {
+              "label": "528 Hz",
+              "value": 3.44
+            }
+          ],
+          "mode": "group",
+          "test": "Omnibus p = 0.013. Versus no music: not significant. Versus 432 Hz: p < 0.05.",
+          "note": "Means ± SD: 3.29 ± 0.93; 2.90 ± 0.99; 3.44 ± 1.01. Mean-based percentages are descriptive; the reported Kruskal–Wallis/Dunn tests compare ranks."
+        },
+        {
+          "label": "Stroop text reading",
+          "unit": "seconds",
+          "values": [
+            {
+              "label": "No music",
+              "value": 8.13
+            },
+            {
+              "label": "432 Hz",
+              "value": 8.23
+            },
+            {
+              "label": "528 Hz",
+              "value": 8.17
+            }
+          ],
+          "mode": "group",
+          "test": "p = 0.970 · no significant group difference.",
+          "note": "A longer completion time is not improved performance. Mean-based percentages are descriptive; the reported Kruskal–Wallis/Dunn tests compare ranks."
+        }
+      ]
+    },
+    {
+      "id": "sound528-khalisha2026",
+      "short": "Khalisha et al. · 2026",
+      "headline": "Sound, play & adolescent mental health.",
+      "system": "emotion",
+      "type": "Three-group intervention",
+      "population": "Adolescents · participant count unverified",
+      "delivery": "Binaural beats centered at 528 and 639 Hz, according to the supplied Scholar Labs summary. Beat difference unverified.",
+      "duration": "Exposure duration unverified",
+      "sourceLabel": "IEEE publisher abstract · acoustic details from supplied Scholar Labs screenshot",
+      "sourceURL": "https://ieeexplore.ieee.org/abstract/document/11567273",
+      "explanation": "The publisher abstract reports average HSCL-25 improvements across board game, sound therapy and combined groups. Facial-emotion and stress detection accompanied the questionnaire.",
+      "limitation": "Full text not accessed. Allocation, absolute scores and significance are unverified. Acoustic details remain provisional. These percentages do not establish differences between groups or isolate 528 Hz.",
+      "metrics": [
+        {
+          "label": "Reported HSCL-25 improvement",
+          "unit": "%",
+          "values": [
+            {
+              "label": "Board game",
+              "value": 22.3
+            },
+            {
+              "label": "Sound therapy",
+              "value": 26.6
+            },
+            {
+              "label": "Combined",
+              "value": 24.5
+            }
+          ],
+          "mode": "reported",
+          "test": "Statistical significance not supplied in the accessible abstract.",
+          "note": "Publisher-reported percentages. Absolute baseline and follow-up HSCL-25 scores are unavailable; no absolute scores are inferred."
+        }
+      ]
+    },
+    {
+      "id": "hsi-c2e2e55e945231",
+      "short": "Bhoot et al. · 2025",
+      "headline": "Listening over four weeks.",
+      "system": "autonomic",
+      "type": "Randomized trial",
+      "population": "60 patients with hypertension · 55 completed",
+      "delivery": "528 Hz OM recording plus standard care versus standard care alone.",
+      "duration": "15 minutes daily · 4 weeks",
+      "sourceLabel": "Original full text · Tables 1–4",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700779/",
+      "explanation": "Pulse and systolic blood pressure improved over time relative to control. SDNN and RMSSD time-by-group interactions were not significant; between-group sleep and total wellbeing differences were not significant.",
+      "limitation": "Chanting, music and frequency are not separated by a matched audio comparison. Five participants were lost to follow-up. Multiple analyses give different results.",
+      "metrics": [
+        {
+          "label": "Systolic blood pressure",
+          "unit": "mmHg",
+          "values": [
+            {
+              "label": "Before",
+              "value": 143.85
+            },
+            {
+              "label": "After",
+              "value": 133.85
+            }
+          ],
+          "mode": "prepost",
+          "test": "Time × group p = 0.004. Within intervention p < 0.01.",
+          "note": "Control: 138.29 to 142.07 mmHg. Intervention mean change −10.00; control +3.79; change comparison p < 0.001."
+        },
+        {
+          "label": "Pulse",
+          "unit": "bpm",
+          "values": [
+            {
+              "label": "Before",
+              "value": 86.52
+            },
+            {
+              "label": "After",
+              "value": 75.93
+            }
+          ],
+          "mode": "prepost",
+          "test": "Time × group p = 0.007.",
+          "note": "Control: 86.21 to 85.14 bpm. Values are four-week group means."
+        },
+        {
+          "label": "RMSSD",
+          "unit": "ms",
+          "values": [
+            {
+              "label": "Before",
+              "value": 59.11
+            },
+            {
+              "label": "After",
+              "value": 87.15
+            }
+          ],
+          "mode": "prepost",
+          "test": "Time × group p = 0.070 · not significant.",
+          "note": "Within-group p < 0.01. Control: 60.61 to 56.79 ms. The numerical increase does not establish a group interaction."
+        }
+      ]
+    },
+    {
+      "id": "sound528-ravikumar2026",
+      "short": "Ravikumar et al. · 2026",
+      "headline": "A four-week meditation programme.",
+      "system": "stress",
+      "type": "Randomized trial",
+      "population": "100 adults · 50 per group",
+      "delivery": "Sound meditation with recorded 528 Hz audio and instruments versus remote music.",
+      "duration": "Daily sessions · 4 weeks",
+      "sourceLabel": "Original full text · Tables 2 and 3",
+      "sourceURL": "https://assets.cureus.com/uploads/original_article/pdf/465976/20260903-1742260-urf4g2.pdf",
+      "explanation": "Anxiety, depression, cortisol and blood pressure favoured the intervention after baseline adjustment.",
+      "limitation": "In-person groups, instruments, equipment and home practice differed from the remote comparator. A frequency-specific effect cannot be separated. Follow-up lasted four weeks.",
+      "metrics": [
+        {
+          "label": "HADS anxiety",
+          "unit": "points",
+          "values": [
+            {
+              "label": "Before",
+              "value": 10.68
+            },
+            {
+              "label": "After",
+              "value": 7.68
+            }
+          ],
+          "mode": "prepost",
+          "test": "Adjusted difference −2.55 points; 95% CI −3.62 to −1.48; Holm p < 0.001.",
+          "note": "Control: 9.92 to 10.32 points. Percentage describes the intervention mean; the adjusted comparison is a separate estimate."
+        },
+        {
+          "label": "Salivary cortisol",
+          "unit": "nmol/L",
+          "values": [
+            {
+              "label": "Before",
+              "value": 15.2
+            },
+            {
+              "label": "After",
+              "value": 12.22
+            }
+          ],
+          "mode": "prepost",
+          "test": "Adjusted difference −2.54 nmol/L; 95% CI −2.95 to −2.13; Holm p < 0.001.",
+          "note": "Control: 15.18 to 14.76 nmol/L."
+        },
+        {
+          "label": "HADS depression",
+          "unit": "points",
+          "values": [
+            {
+              "label": "Before",
+              "value": 9.9
+            },
+            {
+              "label": "After",
+              "value": 7.4
+            }
+          ],
+          "mode": "prepost",
+          "test": "Adjusted difference −2.39 points; 95% CI −3.36 to −1.43; Holm p < 0.001.",
+          "note": "Control: 10.48 to 9.80 points."
+        }
+      ]
+    },
+    {
+      "id": "sound528-heti2024",
+      "short": "Heti & Yeshaswini · 2024",
+      "headline": "A brief anxiety experiment.",
+      "system": "stress",
+      "type": "Reported randomized experiment",
+      "population": "48 analysed · 24 per group",
+      "delivery": "A pure 528 Hz tone versus neutral reading.",
+      "duration": "3 minutes",
+      "sourceLabel": "Original publisher PDF · Tables 3, 4 and 6; verified 5 December 2026",
+      "sourceURL": "https://veterinaria.org/index.php/REDVET/article/download/787/500/",
+      "explanation": "Mean state-anxiety scores fell by 4.63 points after the 528 Hz tone and 0.83 after neutral reading.",
+      "limitation": "Participant flow, outlier handling and several statistical descriptions are inconsistent. The percentages describe scale-score means, not clinical recovery. No biomarker or sustained outcome was measured.",
+      "metrics": [
+        {
+          "label": "State-anxiety score",
+          "unit": "points",
+          "mode": "prepost",
+          "values": [
+            {
+              "label": "Before · 528 Hz",
+              "value": 39.71
+            },
+            {
+              "label": "After · 528 Hz",
+              "value": 35.08
+            }
+          ],
+          "test": "Time × group p = 0.036; experimental paired bootstrap p = 0.009.",
+          "note": "Control: 44.50 to 43.67 points; paired bootstrap p = 0.501. Mean change estimates differ slightly through rounding."
+        },
+        {
+          "label": "Score reduction",
+          "unit": "points",
+          "mode": "absolute",
+          "values": [
+            {
+              "label": "Neutral reading",
+              "value": 0.833
+            },
+            {
+              "label": "528 Hz tone",
+              "value": 4.625
+            }
+          ],
+          "test": "95% CI for experimental mean reduction: 1.709 to 7.582 points.",
+          "note": "Table 6 bootstrap interval. The control interval is −1.541 to 2.791 points."
+        }
+      ]
+    },
+    {
+      "id": "sound528-unhale2023",
+      "short": "Unhale et al. · 2023",
+      "headline": "Different frequencies. Different ratings.",
+      "system": "perception",
+      "type": "Randomized block report",
+      "population": "57 participants · ages 17–20",
+      "delivery": "379, 430 and 528 Hz sound exposures; self-ratings from 1 to 10.",
+      "duration": "5–7 minutes per exposure",
+      "sourceLabel": "Original full text · Tables 1, 2 and 8",
+      "sourceURL": "https://jazindia.com/index.php/jaz/article/download/3467/2917/5261",
+      "explanation": "Mean calmness, focus and stress-relief ratings favoured 430 Hz over 528 Hz. Pooled heart-rate change cannot identify a frequency-specific effect.",
+      "limitation": "The allocation structure and frequency-specific physiology are unclear. Ratings have no meaningful ratio zero; they remain in points rather than percentages.",
+      "metrics": [
+        {
+          "label": "Stress-relief rating",
+          "unit": "/10",
+          "values": [
+            {
+              "label": "379 Hz",
+              "value": 6
+            },
+            {
+              "label": "430 Hz",
+              "value": 8
+            },
+            {
+              "label": "528 Hz",
+              "value": 6
+            }
+          ],
+          "mode": "absolute",
+          "test": "Overall frequency effect p = 0.009; no verified pairwise p-value.",
+          "note": "Published rounded block means; eight block summaries, not eight participants."
+        },
+        {
+          "label": "Calmness rating",
+          "unit": "/10",
+          "values": [
+            {
+              "label": "379 Hz",
+              "value": 8
+            },
+            {
+              "label": "430 Hz",
+              "value": 9
+            },
+            {
+              "label": "528 Hz",
+              "value": 7
+            }
+          ],
+          "mode": "absolute",
+          "test": "Pairwise significance not established.",
+          "note": "Published rounded block means; higher scores represent stronger reported calmness."
+        }
+      ]
+    },
+    {
+      "id": "src-76124b78a2d9",
+      "short": "Babayi & Riazi · 2017",
+      "headline": "Sound in a cell culture.",
+      "system": "cellular",
+      "type": "Human cells in vitro",
+      "population": "Cultured human astrocytes",
+      "delivery": "528 Hz sound at 80, 100 and 120 dB, with ethanol-treated cells and controls.",
+      "duration": "Acute laboratory exposure",
+      "sourceLabel": "Original paper · Results and Figures 1–4; accessible PDF copy",
+      "sourceURL": "https://www.gesundheitszentrum-lahlundpartner.de/_files/ugd/03cc2d_c3a278d0189148b2bbc3d03fb5ec3e0b.pdf",
+      "explanation": "At 80 dB, the authors report about 18% less cell death and about 20% lower LDH release with ethanol exposure. Higher intensities did not reproduce a consistent benefit.",
+      "limitation": "The paper uses inconsistent viability/death descriptions and denominators. Absolute values and exact p-values are not tabulated. Cell results do not establish human treatment or DNA repair.",
+      "qualitative": {
+        "headline": "≈18%",
+        "label": "less cell death, as reported",
+        "items": [
+          "80 dB: reported reduction",
+          "100–120 dB: no consistent benefit"
+        ],
+        "note": "Author-reported approximation; no reconstructed absolute bars or clinical translation."
+      }
+    },
+    {
+      "id": "pmid-30414050",
+      "short": "Babayi Daylari et al. · 2019",
+      "headline": "Steroid signalling in rat brain.",
+      "system": "cellular",
+      "type": "Animal study",
+      "population": "Rats · count not verified from abstract",
+      "delivery": "528 Hz at different intensities; the abstract highlights 100 dB.",
+      "duration": "Prolonged exposure; schedule not verified",
+      "sourceLabel": "Publisher abstract · full methods behind access restriction",
+      "sourceURL": "https://link.springer.com/article/10.1007/s13258-018-0753-6",
+      "explanation": "The abstract reports higher brain testosterone, changes in StAR, SF-1 and aromatase expression, lower reactive oxygen species and reduced anxiety-related behaviour.",
+      "limitation": "No numerical effect size or exact p-value is available in the abstract. Animal outcomes cannot establish human benefit; 100 dB is an experimental condition, not listening guidance.",
+      "qualitative": {
+        "headline": "Gene expression",
+        "label": "measured in animal tissue",
+        "items": [
+          "StAR / SF-1: reported increase",
+          "Aromatase: reported decrease",
+          "ROS: reported decrease"
+        ],
+        "note": "Direction-only evidence from the publisher abstract; magnitude unverified."
+      }
+    },
+    {
+      "id": "sound528-pomazan2023",
+      "short": "Pomazan · ICSIE 2023",
+      "headline": "Emotion, connection & participation.",
+      "system": "emotion",
+      "type": "Reported randomized trial",
+      "population": "28 teenagers · 8 sound, 10 music, 10 control",
+      "delivery": "Spanda device: 410–450 Hz base with 240–500 Hz ranges. The paper maps 528 Hz to a device range through its tuning framework.",
+      "duration": "10 sessions over 8 weeks · sound sessions 20 minutes",
+      "sourceLabel": "Author-uploaded original full text · Tables 1–2 and Results",
+      "sourceURL": "https://www.researchgate.net/publication/377686510_Instruments_for_sound_therapy_vs_music_therapy_for_teenager%27s_emotional_development",
+      "explanation": "Both therapy groups reported improved emotional self-ratings. Their post-test difference was not significant. The publication connects frequency design, tuning and adolescent emotion.",
+      "limitation": "Only eight received sound therapy. The conceptual 528 Hz mapping does not verify a delivered 528 Hz tone. Its gland-frequency explanations are not validated by these outcomes.",
+      "qualitative": {
+        "headline": "p > 0.05",
+        "label": "sound versus active music therapy",
+        "items": [
+          "Self-satisfaction: reported increase",
+          "Aggression / sadness: reported decrease"
+        ],
+        "note": "No reliable numerical means extracted from figures; no invented percentage."
+      }
+    },
+    {
+      "id": "src-aecb8b44badd",
+      "short": "Howes · NASA · 1976",
+      "headline": "How a tone becomes a pitch.",
+      "system": "perception",
+      "type": "Auditory coding paper",
+      "population": "Analysis of neural and psychophysical evidence",
+      "delivery": "A 528 Hz reference appears in a comparison of pitch functions.",
+      "duration": "No therapeutic listening intervention",
+      "sourceLabel": "Original NASA technical memorandum · coding proposal and pitch comparison",
+      "sourceURL": "https://ntrs.nasa.gov/citations/19760013713",
+      "explanation": "The paper relates auditory-nerve discharge timing to perceived pitch. Its 528 Hz reference anchors a psychoacoustic comparison.",
+      "limitation": "A model of hearing does not demonstrate a stress, hormonal or treatment effect. No therapeutic effect size applies.",
+      "qualitative": {
+        "headline": "528 Hz",
+        "label": "a pitch-comparison reference",
+        "items": [
+          "Acoustic frequency",
+          "Neural timing",
+          "Perceived pitch"
+        ],
+        "note": "Conceptual relationship; no measured treatment pathway."
+      }
+    },
+    {
+      "id": "sound528-feneberg2020",
+      "short": "Feneberg et al. · 2020",
+      "headline": "Designing the next comparison.",
+      "system": "methods",
+      "type": "Trial protocol",
+      "population": "90 planned participants · 30 per arm",
+      "delivery": "Frequency-modulated, unmodified and self-selected music. Discusses the earlier 444 Hz-tuned piano experiment.",
+      "duration": "10 planned sessions over 3 weeks",
+      "sourceLabel": "Original full text · frequency rationale and protocol",
+      "sourceURL": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2020.518316/full",
+      "explanation": "MINTREP sets out a controlled approach to music, stress and pain, including blinding and biological measures. It directly discusses the 444 Hz/528 Hz tuning study.",
+      "limitation": "This publication is a protocol and reports no completed outcomes. Its filtering approach is not a specified 528 Hz treatment arm.",
+      "qualitative": {
+        "headline": "3 arms",
+        "label": "a planned comparison",
+        "items": [
+          "Frequency-modulated music",
+          "Unmodified music",
+          "Self-selected music"
+        ],
+        "note": "Planned design, not a result. No improvement percentage applies."
+      }
+    }
+  ],
+  "physicalAcoustics": {
+    "reviewedAt": "2026-12-05",
+    "status": "Published demonstrations and physical-acoustics research; separate from the twelve-publication biological and tuning collection.",
+    "comparisonFinding": "No controlled comparison of 432, 440, 444 and 528 Hz in the same calibrated CymaScope setup was verified in this review.",
+    "sources": [
+      {
+        "id": "cymascope-soma528",
+        "type": "Commissioned visual demonstration",
+        "title": "528 Hz, made visible in water.",
+        "creator": "John Stuart Reid / SomaEnergetics",
+        "frequencies": "528 Hz tuning fork",
+        "url": "https://somaenergetics.com/pages/cymatics-solfeggio-frequencies",
+        "finding": "Original CymaScope photographs and a film document a recorded 528 Hz tuning fork exciting water. The commission also includes 396, 417, 639, 741 and 852 Hz.",
+        "limit": "A commercial commission, with no matched 432/440/444 comparison or statistical geometry analysis supplied. The source discusses noise and harmonics affecting images.",
+        "linkLabel": "View the original images & 528 Hz film"
+      },
+      {
+        "id": "cymascope-tunings",
+        "type": "Instrument-maker demonstration library",
+        "title": "Three tuning references.",
+        "creator": "CymaScope / John and James Stuart Reid",
+        "frequencies": "A4 = 432, 440 and 444 Hz",
+        "url": "https://cymascope.com/cymascope-app/",
+        "finding": "The original app documentation describes physically recorded piano-note imagery at all three tuning references, stored for playback. Each tuning contains a complete musical scale.",
+        "limit": "The same page now lists only 432 and 440 Hz in the version 2.0 features. Current 444 Hz access is unverified. The documentation does not provide a controlled geometry comparison.",
+        "linkLabel": "Read the original and current app documentation"
+      },
+      {
+        "id": "mckusick-2025",
+        "type": "Exploratory video demonstration",
+        "title": "Repeat the tone. Compare the response.",
+        "creator": "Eileen McKusick · 8 February 2025",
+        "frequencies": "432 and 440 Hz",
+        "url": "https://www.youtube.com/watch?v=CAA3JRq_V9U",
+        "finding": "The experimenter reports repeated 432 and 440 Hz trials in small and large CymaScope dishes without obtaining a coherent image in that session, while noting different patterns in past trials.",
+        "limit": "Description-derived report; the video was not independently analysed here. It supplies no controlled four-frequency comparison or quantified repeatability.",
+        "linkLabel": "Watch the experimenter’s published demonstration"
+      },
+      {
+        "id": "sheldrake-2017",
+        "type": "Published physical-acoustics experiment",
+        "title": "Frequency meets its container.",
+        "creator": "Merlin Sheldrake & Rupert Sheldrake · 2017",
+        "frequencies": "50–200 Hz sweep",
+        "url": "https://waterjournal.org/archives/sheldrake/",
+        "finding": "A systematic CymaScope experiment varied frequency, amplitude, water volume, temperature and pressure. Frequency and container diameter most strongly affected pattern morphology in the tested conditions.",
+        "limit": "The frequency range does not directly test 432, 440, 444 or 528 Hz. Findings describe the experimental water system.",
+        "linkLabel": "Read the original experiment · figures & methods"
+      },
+      {
+        "id": "geffen-2025",
+        "type": "Published physical-acoustics experiment",
+        "title": "A vocabulary for wave geometry.",
+        "creator": "Rona Geffen, Amira Val Baker, Daniela Gentile & Paul Oomen · 2025",
+        "frequencies": "Instrument range approximately up to 250 Hz",
+        "url": "https://waterjournal.org/volume-14/baker/",
+        "finding": "The team photographed CymaScope patterns in circular, triangular, square and rectangular cuvettes, classifying formation, morphology and dynamics. It also examined excitation by more than one frequency.",
+        "limit": "The reported setup is not a direct 432/440/444/528 comparison. Geometry depends on the medium, boundaries and excitation conditions.",
+        "linkLabel": "Read the original paper · experimental photographs"
+      }
+    ]
+  }
+}

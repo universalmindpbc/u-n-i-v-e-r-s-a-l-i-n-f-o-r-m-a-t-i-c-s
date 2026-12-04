@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-05",
+  "integratedRepository": "universalmindpbc/universal-mind-website",
+  "integratedBaseCommit": "55cea3a8a8759baec05bb69a72be013f9f42188e",
+  "deploymentSource": "Integrated Universal Mind repository; existing Panthur staging workflow.",
+  "scope": "Module 001, library, required current publication register and research-view source. Context files are synchronised from the integrated deployment source; no hosting migration.",
+  "files": [
+    {
+      "path": "Informatics/library-data/528hz-research-register.json",
+      "sha256": "632fd201b43d772d6bcb063e78227730b796993194e2d5f4c2e62273d95cc848"
+    },
+    {
+      "path": "Informatics/library-data/learning/528-hz.csv",
+      "sha256": "b01b19cad1ae065fb94d9b4776e495a167a1171a565ed6b21b80c19356a66f73"
+    },
+    {
+      "path": "Informatics/library-data/learning/528-hz.json",
+      "sha256": "bb88fdab5fe7dc25fc6a8584e18c1bac72ac08d1218cb7fdba9d6e945dd2652d"
+    },
+    {
+      "path": "Informatics/library-data/learning/index.json",
+      "sha256": "10e76f34153bad5fd5d439ebb0217c873dc9f8c1810ce73128ee6d1f0540fa0e"
+    },
+    {
+      "path": "Informatics/library-data/library.json",
+      "sha256": "cc99bff2d65215bb7afc44375735c1f6eec3a7fce886d7c2a31aa31e1cb48343"
+    },
+    {
+      "path": "Informatics/library-data/sound-edition.json",
+      "sha256": "af9c9833567ac07035c356adae187071c3583acb0551469428e7ae03480cc3ec"
+    },
+    {
+      "path": "Informatics/library-theme.js",
+      "sha256": "43c72255264e4b0079ceb79e8f8784022d338baef2aaafcf5cfae1b848db74cc"
+    },
+    {
+      "path": "Informatics/library.css",
+      "sha256": "d1fe054d70916d00b7c8a2545d8b5603498a121c6e18e48ec5a58219f513863c"
+    },
+    {
+      "path": "Informatics/library.html",
+      "sha256": "2e281cb0d5dacf5018b0546692f8d78d3cb96122eebbbc2726cb0a61c721d7d2"
+    },
+    {
+      "path": "Informatics/library.js",
+      "sha256": "1fe28ae83269e71596eba5a93664953ef4bc720a08904b60849234d7ecc18097"
+    },
+    {
+      "path": "Informatics/research/learning/528-hz/index.html",
+      "sha256": "cc3079e14cdc59ecf91d7228b2691df1a24e62061ff9e00b05194a9d1a57fc14"
+    },
+    {
+      "path": "Informatics/research/learning/index.html",
+      "sha256": "04787a81b55f6a0d9ed77e36bf3a31ff22c3c8e8ee3140163485ec5a859d3847"
+    },
+    {
+      "path": "Informatics/research/learning/learning.css",
+      "sha256": "c1a598d8196021130b71b7ff4ec5873fdd13e69481fbc3f68cc053a527f5a8ac"
+    },
+    {
+      "path": "Informatics/research/learning/learning.js",
+      "sha256": "2d583eaba4f70387fa0d820e77e5284a6994c57065239a1676b1e0dfd34e463e"
+    },
+    {
+      "path": "cloudflare/informatics-sound528-knowledge.js",
+      "sha256": "a36931a9e2864205be4d1f70d352d1b81f92d92320d6ba62182b1882f82c1fad"
+    },
+    {
+      "path": "tools/build-learning.py",
+      "sha256": "3f46a8497a94547efcbe405a9ff929e1e49f85e46e61eb09154847a856434618"
+    },
+    {
+      "path": "tools/check-learning.py",
+      "sha256": "88681b11f5fcbb2ccefd55cb27e6bad58db3ed19d4a7d5f343906ad1ecbdd60d"
+    }
+  ]
+}

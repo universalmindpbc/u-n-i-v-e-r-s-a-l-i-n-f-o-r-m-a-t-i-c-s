@@ -1,0 +1,2408 @@
+{
+  "schemaVersion": "sound528-research/v1",
+  "reviewedAt": "2026-12-05",
+  "id": "528hz-sound-tuning",
+  "title": "528 Hz sound and tuning: human trials, biomarkers and preclinical research",
+  "sourceCount": 12,
+  "sourceAudit": {
+    "reviewedAt": "2026-11-25",
+    "publications": 12,
+    "addedToTopic": 8,
+    "completedAuthorReportedRCTs": 5,
+    "explicitly528HzRCTs": 4,
+    "randomizedBlockClassification": "unresolved",
+    "protocolPublications": 1,
+    "methodsPending": 1
+  },
+  "reviewMethod": "Publication-specific source review. IEEE results are verified against the publisher abstract; acoustic details are provisional from the supplied Google Scholar Labs screenshot. No IEEE full-text access is claimed.",
+  "topic": {
+    "id": "ii",
+    "number": "1.2",
+    "title": "528 Hz sound and tuning: human trials, biomarkers and preclinical research",
+    "trustScore": 2,
+    "sourcePage": 15,
+    "context": "The 528 Hz family includes pure tones, A4 = 444 Hz tuning with C5 near 528 Hz, music and chanting. Each intervention retains its own description.",
+    "papers": [
+      {
+        "id": "ii-sound528-bozok2026",
+        "title": "Acute Music-Frequency Exposure Modulates Salivary Stress and Neurotrophic Markers in Young Adults: A Randomized Controlled Trial",
+        "authors": "Bozok ÜG, Böyük Özcan G, Bayraktar B, Özen D.",
+        "journal": "Brain and Behavior",
+        "year": 2026,
+        "doi": "10.1002/brb3.71452",
+        "pmid": null,
+        "urls": [
+          "https://doi.org/10.1002/brb3.71452"
+        ],
+        "collections": [
+          "sound"
+        ],
+        "origin": "update",
+        "categories": [
+          "Molecular biomarkers",
+          "Clinical & self-report"
+        ],
+        "targets": [],
+        "kind": "Randomized controlled trial; 162 students; three parallel groups",
+        "design": "Randomized controlled trial; 162 students; three parallel groups",
+        "finding": "After 20 minutes of 528 Hz-labelled instrumental music, salivary CREB was higher and GRP78 lower than in the no-music group. Stroop performance did not differ. Table 1 gives 528 Hz and control the same BDNF significance label, despite the more positive abstract.",
+        "summary": "After 20 minutes of 528 Hz-labelled instrumental music, salivary CREB was higher and GRP78 lower than in the no-music group. Stroop performance did not differ. Table 1 gives 528 Hz and control the same BDNF significance label, despite the more positive abstract.",
+        "limitation": "Exploratory salivary measures do not establish brain neuroplasticity, neuroprotection or experienced stress relief. Audio calibration and masking are insufficiently described. The abstract/table disagreement and inconsistent baseline-sampling description reduce confidence.",
+        "quotes": [],
+        "archiveEntries": [],
+        "priority": 1,
+        "stars": 2,
+        "ratingBasis": "The methods report manual permuted-block allocation to 528 Hz music, 432 Hz music or no music (54 per group). All 162 completed the acute assessment. Double blinding is not established; the reported registration label is not an NCT identifier.",
+        "paperTrustAssessment": {
+          "score": 2,
+          "scope": "Paper",
+          "status": "assessed",
+          "randomizedControlledTrial": true,
+          "blinding": "not-confirmed",
+          "peerReviewed": true,
+          "basis": "The methods report manual permuted-block allocation to 528 Hz music, 432 Hz music or no music (54 per group). All 162 completed the acute assessment. Double blinding is not established; the reported registration label is not an NCT identifier.",
+          "sources": [
+            "https://doi.org/10.1002/brb3.71452"
+          ],
+          "reviewScope": "Publication-specific methods and results review; separate from a formal risk-of-bias instrument.",
+          "assessedAt": "2026-11-25"
+        },
+        "studyDesignAssessment": {
+          "basis": "The methods report manual permuted-block allocation to 528 Hz music, 432 Hz music or no music (54 per group). All 162 completed the acute assessment. Double blinding is not established; the reported registration label is not an NCT identifier.",
+          "sources": [
+            "https://doi.org/10.1002/brb3.71452"
+          ],
+          "reviewedAt": "2026-11-25"
+        },
+        "jadad": {
+          "status": "unassessed",
+          "score": null
+        },
+        "citationCount": null,
+        "evidence": {
+          "trialId": "10.1002/brb3.71452",
+          "researchRole": "528 Hz intervention",
+          "sampleSize": 162
+        },
+        "sourceType": "Journal publication",
+        "sourceVerification": "Full text reviewed",
+        "recordId": "sound528-bozok2026",
+        "sourcePages": []
+      },
+      {
+        "id": "ii-hsi-c2e2e55e945231",
+        "title": "Effect of OM Chanting of 528Hz Frequency on Heart Rate Variability, Psychological Wellbeing, and Quality of Sleep in Patients of Hypertension: A Randomised Controlled Trial",
+        "authors": "Bhoot A, Chowdhury AB, Shah H, Vaishnav B.",
+        "journal": "Annals of Neurosciences",
+        "year": 2025,
+        "doi": "10.1177/09727531251390261",
+        "pmid": "41395351",
+        "urls": [
+          "https://doi.org/10.1177/09727531251390261",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700779/"
+        ],
+        "collections": [
+          "sound"
+        ],
+        "origin": "update",
+        "categories": [
+          "Clinical & self-report"
+        ],
+        "targets": [],
+        "kind": "Randomized controlled trial; 60 patients; 55 completed four weeks",
+        "design": "Randomized controlled trial; 60 patients; 55 completed four weeks",
+        "finding": "Fifteen minutes of daily listening to 528 Hz OM chanting plus standard care produced promising blood-pressure and perceived-stress results against standard care. Pulse and systolic-pressure time-by-group interactions were significant; SDNN and RMSSD interactions were not. Between-group sleep and total wellbeing differences were not significant.",
+        "summary": "Fifteen minutes of daily listening to 528 Hz OM chanting plus standard care produced promising blood-pressure and perceived-stress results against standard care. Pulse and systolic-pressure time-by-group interactions were significant; SDNN and RMSSD interactions were not. Between-group sleep and total wellbeing differences were not significant.",
+        "limitation": "The study evaluates a chanting-and-listening practice. There is no matched recording at another tuning, and five participants were lost to follow-up. Multiple outcomes and differing statistical results limit a broad claim of improved autonomic function or sleep.",
+        "quotes": [],
+        "archiveEntries": [],
+        "priority": 1,
+        "stars": 2,
+        "ratingBasis": "WINPEPI software allocated 30 patients per group. Standard care was the comparator. Participant and assessor masking were not established. Full-text tables were checked alongside the abstract.",
+        "paperTrustAssessment": {
+          "score": 2,
+          "scope": "Paper",
+          "status": "assessed",
+          "randomizedControlledTrial": true,
+          "blinding": "not-confirmed",
+          "peerReviewed": true,
+          "basis": "WINPEPI software allocated 30 patients per group. Standard care was the comparator. Participant and assessor masking were not established. Full-text tables were checked alongside the abstract.",
+          "sources": [
+            "https://doi.org/10.1177/09727531251390261",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700779/"
+          ],
+          "reviewScope": "Publication-specific methods and results review; separate from a formal risk-of-bias instrument.",
+          "assessedAt": "2026-11-25"
+        },
+        "studyDesignAssessment": {
+          "basis": "WINPEPI software allocated 30 patients per group. Standard care was the comparator. Participant and assessor masking were not established. Full-text tables were checked alongside the abstract.",
+          "sources": [
+            "https://doi.org/10.1177/09727531251390261",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700779/"
+          ],
+          "reviewedAt": "2026-11-25"
+        },
+        "jadad": {
+          "status": "unassessed",
+          "score": null
+        },
+        "citationCount": null,
+        "evidence": {
+          "trialId": "10.1177/09727531251390261",
+          "researchRole": "528 Hz intervention",
+          "sampleSize": 60
+        },
+        "sourceType": "Journal publication",
+        "sourceVerification": "Full text reviewed",
+        "recordId": "hsi-c2e2e55e945231",
+        "sourcePages": []
+      },
+      {
+        "id": "ii-sound528-heti2024",
+        "title": "528Hz: The Sound Of Tranquillity And Its Effect On Anxiety",
+        "authors": "Heti M, Yeshaswini V.",
+        "journal": "Revista Electrónica de Veterinaria",
+        "year": 2024,
+        "doi": "10.69980/redvet.v25i1S.787",
+        "pmid": null,
+        "urls": [
+          "https://doi.org/10.69980/redvet.v25i1S.787",
+          "https://veterinaria.org/index.php/REDVET/article/download/787/500/",
+          "https://www.cabidigitallibrary.org/doi/full/10.5555/20240419729"
+        ],
+        "collections": [
+          "sound"
+        ],
+        "origin": "update",
+        "categories": [
+          "Clinical & self-report"
+        ],
+        "targets": [],
+        "kind": "Reported randomized controlled experiment; 48 analysed; single session",
+        "design": "Reported randomized controlled experiment; 48 analysed; single session",
+        "finding": "A three-minute exposure described as a pure 528 Hz tone was compared with neutral reading. Mean state-anxiety scores fell by 4.63 points in the sound group and 0.83 in controls; the reported time-by-group interaction was p = .036.",
+        "summary": "A three-minute exposure described as a pure 528 Hz tone was compared with neutral reading. Mean state-anxiety scores fell by 4.63 points in the sound group and 0.83 in controls; the reported time-by-group interaction was p = .036.",
+        "limitation": "Random sequence generation and concealment are unspecified. Participant-flow arithmetic, outlier handling, STAI descriptions and statistical reporting contain inconsistencies. No biomarkers or sustained outcomes were measured. Treat this as a low-confidence preliminary result.",
+        "quotes": [],
+        "archiveEntries": [],
+        "priority": 1,
+        "stars": 2,
+        "ratingBasis": "The full paper explicitly reports random allocation to two groups of 24. Its design meets the library RCT category, while serious reporting weaknesses remain.",
+        "paperTrustAssessment": {
+          "score": 2,
+          "scope": "Paper",
+          "status": "assessed",
+          "randomizedControlledTrial": true,
+          "blinding": "not-confirmed",
+          "peerReviewed": true,
+          "basis": "The full paper explicitly reports random allocation to two groups of 24. Its design meets the library RCT category, while serious reporting weaknesses remain.",
+          "sources": [
+            "https://doi.org/10.69980/redvet.v25i1S.787",
+            "https://veterinaria.org/index.php/REDVET/article/download/787/500/",
+            "https://www.cabidigitallibrary.org/doi/full/10.5555/20240419729"
+          ],
+          "reviewScope": "Publication-specific methods and results review; separate from a formal risk-of-bias instrument.",
+          "assessedAt": "2026-11-25"
+        },
+        "studyDesignAssessment": {
+          "basis": "The full paper explicitly reports random allocation to two groups of 24. Its design meets the library RCT category, while serious reporting weaknesses remain.",
+          "sources": [
+            "https://doi.org/10.69980/redvet.v25i1S.787",
+            "https://veterinaria.org/index.php/REDVET/article/download/787/500/",
+            "https://www.cabidigitallibrary.org/doi/full/10.5555/20240419729"
+          ],
+          "reviewedAt": "2026-11-25"
+        },
+        "jadad": {
+          "status": "unassessed",
+          "score": null
+        },
+        "citationCount": null,
+        "evidence": {
+          "trialId": "10.69980/redvet.v25i1S.787",
+          "researchRole": "528 Hz intervention",
+          "sampleSize": 48
+        },
+        "sourceType": "Journal publication",
+        "sourceVerification": "Full text reviewed",
+        "recordId": "sound528-heti2024",
+        "sourcePages": []
+      },
+      {
+        "id": "ii-sound528-ravikumar2026",
+        "title": "Effects of a Sound-Based Meditative Intervention on Anxiety, Depression, Salivary Cortisol Levels, and Blood Pressure: A Randomized Controlled Trial",
+        "authors": "Ravikumar H, Sathyanarayanan S.",
+        "journal": "Cureus",
+        "year": 2026,
+        "doi": "10.7759/cureus.115693",
+        "pmid": null,
+        "urls": [
+          "https://doi.org/10.7759/cureus.115693",
+          "https://assets.cureus.com/uploads/original_article/pdf/465976/20260903-1742260-urf4g2.pdf"
+        ],
+        "collections": [
+          "sound"
+        ],
+        "origin": "update",
+        "categories": [
+          "Molecular biomarkers",
+          "Clinical & self-report",
+          "Heart rate & autonomic"
+        ],
+        "targets": [],
+        "kind": "Randomized controlled trial; 100 adults; four weeks; blinded blood-pressure and laboratory assessors",
+        "design": "Randomized controlled trial; 100 adults; four weeks; blinded blood-pressure and laboratory assessors",
+        "finding": "Daily sound meditation incorporating recorded 528 Hz audio and acoustic instruments outperformed remotely delivered music on anxiety, depression, salivary cortisol and blood pressure. Adjusted differences included HADS anxiety −2.55 points (95% CI −3.62 to −1.48) and cortisol −2.54 nmol/L (−2.95 to −2.13).",
+        "summary": "Daily sound meditation incorporating recorded 528 Hz audio and acoustic instruments outperformed remotely delivered music on anxiety, depression, salivary cortisol and blood pressure. Adjusted differences included HADS anxiety −2.55 points (95% CI −3.62 to −1.48) and cortisol −2.54 nmol/L (−2.95 to −2.13).",
+        "limitation": "In-person group meditation, instruments, equipment and extra home practice differed from the online control. Their contributions cannot be separated. Follow-up ended at four weeks, acoustic calibration was incomplete, and the registered POMS-SF outcome was omitted.",
+        "quotes": [],
+        "archiveEntries": [],
+        "priority": 1,
+        "stars": 2,
+        "ratingBasis": "Lottery allocation assigned 50 participants per arm; all completed follow-up. Baseline-adjusted ANCOVA and Holm correction were reported. Blood-pressure and laboratory assessors were blinded. The paper also reports participant blinding, but its implementation is unclear because the intervention was delivered in person and the control remotely.",
+        "paperTrustAssessment": {
+          "score": 2,
+          "scope": "Paper",
+          "status": "assessed",
+          "randomizedControlledTrial": true,
+          "blinding": "assessor-masked",
+          "peerReviewed": true,
+          "basis": "Lottery allocation assigned 50 participants per arm; all completed follow-up. Baseline-adjusted ANCOVA and Holm correction were reported. Blood-pressure and laboratory assessors were blinded. The paper also reports participant blinding, but its implementation is unclear because the intervention was delivered in person and the control remotely.",
+          "sources": [
+            "https://doi.org/10.7759/cureus.115693",
+            "https://assets.cureus.com/uploads/original_article/pdf/465976/20260903-1742260-urf4g2.pdf"
+          ],
+          "reviewScope": "Publication-specific methods and results review; separate from a formal risk-of-bias instrument.",
+          "assessedAt": "2026-11-25"
+        },
+        "studyDesignAssessment": {
+          "basis": "Lottery allocation assigned 50 participants per arm; all completed follow-up. Baseline-adjusted ANCOVA and Holm correction were reported. Blood-pressure and laboratory assessors were blinded. The paper also reports participant blinding, but its implementation is unclear because the intervention was delivered in person and the control remotely.",
+          "sources": [
+            "https://doi.org/10.7759/cureus.115693",
+            "https://assets.cureus.com/uploads/original_article/pdf/465976/20260903-1742260-urf4g2.pdf"
+          ],
+          "reviewedAt": "2026-11-25",
+          "maskingRoles": {
+            "participants": "Reported blinded; implementation unclear because delivery settings differed",
+            "blood-pressure assessors": "Blinded to group allocation",
+            "cortisol laboratory personnel": "Blinded to group allocation"
+          }
+        },
+        "jadad": {
+          "status": "unassessed",
+          "score": null
+        },
+        "citationCount": null,
+        "evidence": {
+          "trialId": "CTRI/2025/01/078996",
+          "researchRole": "528 Hz intervention",
+          "sampleSize": 100
+        },
+        "sourceType": "Journal publication",
+        "sourceVerification": "Full text reviewed",
+        "recordId": "sound528-ravikumar2026",
+        "sourcePages": []
+      },
+      {
+        "id": "ii-src-ae3dc0d94fef",
+        "recordId": "src-ae3dc0d94fef",
+        "title": "Effect of 528 Hz Music on the Endocrine System and Autonomic Nervous System",
+        "journal": "Health",
+        "year": 2018,
+        "authors": "Akimoto K, Hu A, Yamaguchi T, Kobayashi H.",
+        "design": "Small participant-masked crossover study",
+        "urls": [
+          "https://www.scirp.org/pdf/Health_2018090514214117.pdf",
+          "https://doi.org/10.4236/health.2018.109088"
+        ],
+        "quotes": [],
+        "citationCount": 4,
+        "sourcePages": [
+          15
+        ],
+        "targets": [
+          "OXT"
+        ],
+        "categories": [
+          "Molecular biomarkers",
+          "Heart rate & autonomic"
+        ],
+        "doi": "10.4236/health.2018.109088",
+        "pmid": null,
+        "aliases": [
+          "portal-75ae9eff6740"
+        ],
+        "summary": "Oxytocin almost doubled within five minutes of listening to 528 Hz music. The increase with 440 Hz music was not statistically significant. Mean saliva levels rose from 37.57 to 73.58 pg/mL in the 528 Hz condition (p < 0.038). Cortisol also fell later after 528 Hz music.",
+        "limitation": "Nine healthy adults took part. These short-term saliva findings need independent replication in larger samples.",
+        "summarySource": {
+          "name": "I AM portal",
+          "url": "https://doi.org/10.4236/health.2018.109088",
+          "reviewedAt": "2026-08-15"
+        },
+        "paperTrustAssessment": {
+          "score": 1,
+          "scope": "Paper",
+          "status": "assessed",
+          "randomizedControlledTrial": false,
+          "blinding": "participant-masked",
+          "peerReviewed": true,
+          "basis": "Small crossover study; participants were not told the tuning. Randomized order and double blinding were not established.",
+          "sources": [
+            "https://doi.org/10.4236/health.2018.109088"
+          ],
+          "assessedAt": "2026-11-25"
+        },
+        "quotationReview": {
+          "basis": "Original extracts remain in the archived source record; current display uses the checked summary.",
+          "reviewedAt": "2026-11-25"
+        }
+      },
+      {
+        "id": "ii-pmid-30414050",
+        "recordId": "pmid-30414050",
+        "title": "Influence of various intensities of 528 Hz sound-wave in production of testosterone in rat’s brain and analysis of behavioral changes",
+        "journal": "Genes and Genomics",
+        "year": 2019,
+        "authors": "Babayi Daylari T, Riazi GH, Pooyan S, Fathi E, Hedayati Katouli F.",
+        "design": "Preclinical rat experiment",
+        "urls": [
+          "https://link.springer.com/article/10.1007/s13258-018-0753-6"
+        ],
+        "quotes": [
+          [
+            {
+              "text": "“sound waves with 528 Hz frequency in 100 dB intensity induce testosterone production in brain by enhancing StAR and SF-1 and reducing P450 aromatase gene expression.”",
+              "emphasis": false
+            }
+          ],
+          [
+            {
+              "text": "“Frequency of 528 Hz also reduces total concentration of reactive oxidative species in brain tissue.”",
+              "emphasis": false
+            }
+          ],
+          [
+            {
+              "text": "“Prolonged exposure to this sound wave showed reduction of anxiety related behaviors in rats. The results reveal that reduced anxiety is related to increased concentration of testosterone in brain. This study may lead to ascertain a possible therapy in which sounds may be utilized to reduce anxiety in individual.”",
+              "emphasis": false
+            }
+          ]
+        ],
+        "citationCount": null,
+        "sourcePages": [
+          15
+        ],
+        "targets": [],
+        "categories": [
+          "Gene expression",
+          "Brain & nervous system",
+          "Clinical & self-report"
+        ],
+        "doi": "10.1007/s13258-018-0753-6",
+        "pmid": "30414050",
+        "paperTrustAssessment": {
+          "score": 1,
+          "scope": "Paper",
+          "status": "assessed",
+          "randomizedControlledTrial": null,
+          "blinding": "not-confirmed",
+          "peerReviewed": true,
+          "basis": "Indexed peer-reviewed research; a qualifying randomized controlled design is not established in the reviewed record.",
+          "sources": [
+            "https://pubmed.ncbi.nlm.nih.gov/30414050/",
+            "https://doi.org/10.1007/s13258-018-0753-6",
+            "https://link.springer.com/article/10.1007/s13258-018-0753-6"
+          ],
+          "reviewScope": "Existing publication-specific assessments and bibliographic indexing; no blanket full-text appraisal.",
+          "assessedAt": "2026-10-27"
+        },
+        "summary": "Rat-brain and behavioural research examines 528 Hz exposure at different sound intensities.",
+        "limitation": "Animal tissue and behavioural findings provide mechanistic context; they do not establish human treatment effects. The reported 100 dB condition is not a recommended human listening level."
+      },
+      {
+        "id": "ii-src-76124b78a2d9",
+        "recordId": "src-76124b78a2d9",
+        "title": "The Effects of 528 Hz Sound Wave to Reduce Cell Death in Human Astrocyte Primary Cell Culture Treated with Ethanol",
+        "journal": "Journal of Addiction Research & Therapy",
+        "year": null,
+        "authors": "",
+        "design": "In-vitro astrocyte experiment",
+        "urls": [
+          "https://www.omicsonline.org/open-access/the-effects-of-528-hz-sound-wave-to-reduce-cell-death-in-human-astrocyteprimary-cell-culture-treated-with-ethanol-2155-6105-1000335.php?aid=91771"
+        ],
+        "quotes": [
+          [
+            {
+              "text": "“The current results show that in IC50 of ethanol, the frequency of 528 Hz increased cells viability about 20% and the level of ROS production has been reduced up to 100%.”",
+              "emphasis": false
+            }
+          ],
+          [
+            {
+              "text": "“In this research the complex effects of two agents such as ethanol along with 528 Hz sound wave was studied and results of human astrocyte cell culture exposed with ethanol and 528 Hz sound wave showed that the ethanol damages reduced by the sound wave and therefore it can be useful for alcohol addicted peoples.”",
+              "emphasis": false
+            }
+          ],
+          [
+            {
+              "text": "“The neural changes induced by alcohol consumption may be related to the disorder of signaling pathways such as protein expression and gene transcription at the cellular level. Therefore, the use of these sound waves can be useful to reduce the toxic effects of ethanol on astrocytes cells culture.”",
+              "emphasis": false
+            }
+          ]
+        ],
+        "citationCount": 2,
+        "sourcePages": [
+          16
+        ],
+        "targets": [],
+        "categories": [
+          "Brain & nervous system"
+        ],
+        "doi": null,
+        "pmid": null,
+        "paperTrustAssessment": {
+          "score": null,
+          "scope": "Paper",
+          "status": "unassessed",
+          "randomizedControlledTrial": null,
+          "blinding": "not-confirmed",
+          "peerReviewed": false,
+          "basis": "Publication-specific design or publication status remains unconfirmed.",
+          "sources": [
+            "https://www.omicsonline.org/open-access/the-effects-of-528-hz-sound-wave-to-reduce-cell-death-in-human-astrocyteprimary-cell-culture-treated-with-ethanol-2155-6105-1000335.php?aid=91771"
+          ],
+          "reviewScope": "Existing publication-specific assessments and bibliographic indexing; no blanket full-text appraisal.",
+          "assessedAt": "2026-10-27"
+        },
+        "summary": "Cell-culture research examines viability and oxidative-stress measures after ethanol and 528 Hz sound exposure.",
+        "limitation": "Cultured-cell outcomes do not establish treatment efficacy for alcohol dependence or regeneration of the human brain."
+      },
+      {
+        "id": "ii-src-aecb8b44badd",
+        "recordId": "src-aecb8b44badd",
+        "title": "Neural Coding of High-Frequency Tones",
+        "journal": "NASA",
+        "year": null,
+        "authors": "",
+        "design": "Auditory coding reference; not a stress-reduction trial",
+        "urls": [
+          "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19760013713.pdf"
+        ],
+        "quotes": [
+          [
+            {
+              "text": "“Central Nervous System, high frequencies, psychological effects”",
+              "emphasis": false
+            }
+          ],
+          [
+            {
+              "text": "‘’the resulting estimated pitch function (where the minimal discharge interval is assumed to occur at 15khz) is in excellent agreement with that psychoacoustically generated function of reference frequency 528hz which may be expected to possess the least bias’’",
+              "emphasis": false
+            }
+          ]
+        ],
+        "citationCount": 2,
+        "sourcePages": [
+          16
+        ],
+        "targets": [],
+        "categories": [
+          "Brain & nervous system"
+        ],
+        "doi": null,
+        "pmid": null,
+        "paperTrustAssessment": {
+          "score": null,
+          "scope": "Paper",
+          "status": "unassessed",
+          "randomizedControlledTrial": null,
+          "blinding": "not-confirmed",
+          "peerReviewed": false,
+          "basis": "Publication-specific design or publication status remains unconfirmed.",
+          "sources": [
+            "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19760013713.pdf"
+          ],
+          "reviewScope": "Existing publication-specific assessments and bibliographic indexing; no blanket full-text appraisal.",
+          "assessedAt": "2026-10-27"
+        },
+        "summary": "This archival auditory-coding paper uses a 528 Hz reference in a pitch-comparison context.",
+        "limitation": "Retained as auditory-science background. It supplies no evidence of therapeutic stress reduction at 528 Hz."
+      },
+      {
+        "id": "ii-sound528-unhale2023",
+        "title": "Study On Impact of Sound Frequency on Human Well Being Using Randomized Block Design",
+        "authors": "Unhale SI, Khairnar SL, Joshi MA.",
+        "journal": "Journal of Advanced Zoology",
+        "year": 2023,
+        "doi": "10.53555/jaz.v44iS8.3467",
+        "pmid": null,
+        "urls": [
+          "https://doi.org/10.53555/jaz.v44iS8.3467",
+          "https://jazindia.com/index.php/jaz/article/download/3467/2917/5261"
+        ],
+        "collections": [
+          "sound"
+        ],
+        "origin": "update",
+        "categories": [
+          "Clinical & self-report",
+          "Heart rate & autonomic"
+        ],
+        "targets": [],
+        "kind": "Reported randomized block experiment; RCT eligibility unresolved",
+        "design": "Reported randomized block experiment; RCT eligibility unresolved",
+        "finding": "The report includes 57 participants aged 17–20 and exposures labelled 379, 430 and 528 Hz. Mean ratings for calmness, focus and stress relief were higher at 430 Hz than at 528 Hz. A pooled before-and-after heart-rate reduction from 80.56 to 79.25 bpm does not separate the frequencies.",
+        "summary": "The report includes 57 participants aged 17–20 and exposures labelled 379, 430 and 528 Hz. Mean ratings for calmness, focus and stress relief were higher at 430 Hz than at 528 Hz. A pooled before-and-after heart-rate reduction from 80.56 to 79.25 bpm does not separate the frequencies.",
+        "limitation": "The allocation and repeated-exposure structure are unclear; group sizes, sequence concealment and frequency-specific heart-rate comparisons are not adequately reported. A pooled change cannot identify the effect of 528 Hz. Randomized block design is a randomization method, but the reporting is insufficient to confirm a qualifying controlled trial here.",
+        "quotes": [],
+        "archiveEntries": [],
+        "priority": 1,
+        "stars": 1,
+        "ratingBasis": "The methods state random assignment within eight blocks, while also describing three exposures per participant. Retain the author-reported design and mark RCT eligibility unresolved rather than infer an independently verified RCT.",
+        "paperTrustAssessment": {
+          "score": 1,
+          "scope": "Paper",
+          "status": "assessed",
+          "randomizedControlledTrial": null,
+          "blinding": "not-confirmed",
+          "peerReviewed": true,
+          "basis": "The methods state random assignment within eight blocks, while also describing three exposures per participant. Retain the author-reported design and mark RCT eligibility unresolved rather than infer an independently verified RCT.",
+          "sources": [
+            "https://doi.org/10.53555/jaz.v44iS8.3467",
+            "https://jazindia.com/index.php/jaz/article/download/3467/2917/5261"
+          ],
+          "reviewScope": "Publication-specific methods and results review; separate from a formal risk-of-bias instrument.",
+          "assessedAt": "2026-11-25"
+        },
+        "studyDesignAssessment": {
+          "basis": "The methods state random assignment within eight blocks, while also describing three exposures per participant. Retain the author-reported design and mark RCT eligibility unresolved rather than infer an independently verified RCT.",
+          "sources": [
+            "https://doi.org/10.53555/jaz.v44iS8.3467",
+            "https://jazindia.com/index.php/jaz/article/download/3467/2917/5261"
+          ],
+          "reviewedAt": "2026-11-25"
+        },
+        "jadad": {
+          "status": "unassessed",
+          "score": null
+        },
+        "citationCount": null,
+        "evidence": {
+          "trialId": "10.53555/jaz.v44iS8.3467",
+          "researchRole": "528 Hz intervention",
+          "sampleSize": 57
+        },
+        "sourceType": "Journal publication",
+        "sourceVerification": "Full text reviewed",
+        "recordId": "sound528-unhale2023",
+        "sourcePages": []
+      },
+      {
+        "id": "ii-sound528-pomazan2023",
+        "title": "Instruments for sound therapy vs. music therapy for teenager's emotional development",
+        "authors": "Pomazan VM.",
+        "journal": "Proceedings of ICSIE 2023 · ACM",
+        "year": 2023,
+        "doi": "10.1145/3634848.3634863",
+        "pmid": null,
+        "urls": [
+          "https://doi.org/10.1145/3634848.3634863",
+          "https://www.researchgate.net/publication/377686510_Instruments_for_sound_therapy_vs_music_therapy_for_teenager%27s_emotional_development"
+        ],
+        "collections": [
+          "sound"
+        ],
+        "origin": "update",
+        "categories": [
+          "Clinical & self-report"
+        ],
+        "targets": [],
+        "kind": "Author-reported randomized controlled conference study; 28 adolescents",
+        "design": "Author-reported randomized controlled conference study; 28 adolescents",
+        "finding": "The paper describes randomized groups receiving a sound device, active music therapy or control. It reports improvements in emotional self-ratings, without a significant difference between the two therapy groups.",
+        "summary": "The paper describes randomized groups receiving a sound device, active music therapy or control. It reports improvements in emotional self-ratings, without a significant difference between the two therapy groups.",
+        "limitation": "Only eight participants received the sound device. The described frequencies are 240–500 Hz with a 410–450 Hz base; 528 Hz appears in the conceptual Solfeggio mapping, rather than as a verified delivered tone. This is related frequency-family context with uncertain transfer to 528 Hz listening.",
+        "quotes": [],
+        "archiveEntries": [],
+        "priority": 1,
+        "stars": 2,
+        "ratingBasis": "The full conference paper reports random distribution of 28 participants (8/10/10) but gives no sequence or concealment method. It is retained as an author-reported RCT, with masking unconfirmed, and separated from the four trials explicitly including 528 Hz.",
+        "paperTrustAssessment": {
+          "score": 2,
+          "scope": "Paper",
+          "status": "assessed",
+          "randomizedControlledTrial": true,
+          "blinding": "not-confirmed",
+          "peerReviewed": true,
+          "basis": "The full conference paper reports random distribution of 28 participants (8/10/10) but gives no sequence or concealment method. It is retained as an author-reported RCT, with masking unconfirmed, and separated from the four trials explicitly including 528 Hz.",
+          "sources": [
+            "https://doi.org/10.1145/3634848.3634863",
+            "https://www.researchgate.net/publication/377686510_Instruments_for_sound_therapy_vs_music_therapy_for_teenager%27s_emotional_development"
+          ],
+          "reviewScope": "Publication-specific methods and results review; separate from a formal risk-of-bias instrument.",
+          "assessedAt": "2026-11-25"
+        },
+        "studyDesignAssessment": {
+          "basis": "The full conference paper reports random distribution of 28 participants (8/10/10) but gives no sequence or concealment method. It is retained as an author-reported RCT, with masking unconfirmed, and separated from the four trials explicitly including 528 Hz.",
+          "sources": [
+            "https://doi.org/10.1145/3634848.3634863",
+            "https://www.researchgate.net/publication/377686510_Instruments_for_sound_therapy_vs_music_therapy_for_teenager%27s_emotional_development"
+          ],
+          "reviewedAt": "2026-11-25"
+        },
+        "jadad": {
+          "status": "unassessed",
+          "score": null
+        },
+        "citationCount": null,
+        "evidence": {
+          "trialId": "10.1145/3634848.3634863",
+          "researchRole": "Related frequency-family context",
+          "sampleSize": 28
+        },
+        "sourceType": "Conference paper",
+        "sourceVerification": "Full text reviewed",
+        "recordId": "sound528-pomazan2023",
+        "sourcePages": []
+      },
+      {
+        "id": "ii-sound528-khalisha2026",
+        "title": "Real-Time Analysis of Therapeutic Board Game and Sound Therapy Effects on Adolescent Mental Health Using Facial Emotion and Stress Detection",
+        "authors": "Khalisha S, Alfarezy K, Villanda TM, Herlambang AF, Rahaman MS, Fikry M.",
+        "journal": "IEEE International Conference on Activity and Behavior Computing",
+        "year": 2026,
+        "doi": "10.1109/ABC68169.2026.11567273",
+        "pmid": null,
+        "urls": [
+          "https://doi.org/10.1109/ABC68169.2026.11567273",
+          "https://ieeexplore.ieee.org/abstract/document/11567273"
+        ],
+        "collections": [
+          "sound"
+        ],
+        "origin": "update",
+        "categories": [
+          "Clinical & self-report"
+        ],
+        "targets": [],
+        "kind": "Three-group intervention study; allocation not verified",
+        "design": "Three-group intervention study; allocation not verified",
+        "finding": "Three groups received board game only, sound therapy only, or both. The IEEE abstract reports average HSCL-25 improvements of 22.3%, 26.6% and 24.5%, respectively. The supplied Google Scholar Labs screenshot describes binaural beats centered at 528 and 639 Hz; those acoustic details remain summary-derived. Facial-emotion and stress detection supplemented the questionnaire.",
+        "summary": "Three groups received board game only, sound therapy only, or both. The IEEE abstract reports average HSCL-25 improvements of 22.3%, 26.6% and 24.5%, respectively. The supplied Google Scholar Labs screenshot describes binaural beats centered at 528 and 639 Hz; those acoustic details remain summary-derived. Facial-emotion and stress detection supplemented the questionnaire.",
+        "limitation": "The publisher abstract verifies the groups and reported percentages. Participant sample size, allocation, exposure duration, absolute HSCL-25 scores and statistical significance are not established from the accessible abstract. The full paper has not been accessed for this update. The screenshot-derived frequencies remain provisional; the beat difference is unspecified. These results do not isolate a 528 Hz effect or establish superiority between groups.",
+        "quotes": [],
+        "archiveEntries": [],
+        "priority": 1,
+        "stars": null,
+        "ratingBasis": "IEEE publisher abstract reviewed on 5 December 2026; acoustic details provisionally transcribed from Ben’s Google Scholar Labs screenshot. RCT eligibility unresolved.",
+        "paperTrustAssessment": {
+          "score": null,
+          "scope": "Paper",
+          "status": "unassessed",
+          "randomizedControlledTrial": null,
+          "blinding": "not-confirmed",
+          "peerReviewed": false,
+          "basis": "IEEE publisher abstract reviewed on 5 December 2026; acoustic details provisionally transcribed from Ben’s Google Scholar Labs screenshot. RCT eligibility unresolved.",
+          "sources": [
+            "https://doi.org/10.1109/ABC68169.2026.11567273",
+            "https://ieeexplore.ieee.org/abstract/document/11567273"
+          ],
+          "reviewScope": "Publication-specific methods and results review; separate from a formal risk-of-bias instrument.",
+          "assessedAt": "2026-12-05"
+        },
+        "studyDesignAssessment": {
+          "basis": "IEEE publisher abstract reviewed on 5 December 2026; acoustic details provisionally transcribed from Ben’s Google Scholar Labs screenshot. RCT eligibility unresolved.",
+          "sources": [
+            "https://doi.org/10.1109/ABC68169.2026.11567273",
+            "https://ieeexplore.ieee.org/abstract/document/11567273"
+          ],
+          "reviewedAt": "2026-12-05"
+        },
+        "jadad": {
+          "status": "unassessed",
+          "score": null
+        },
+        "citationCount": null,
+        "evidence": {
+          "trialId": "10.1109/ABC68169.2026.11567273",
+          "researchRole": "528/639 Hz sound and adolescent mental health; acoustic details provisional",
+          "sampleSize": null
+        },
+        "sourceType": "Conference paper",
+        "sourceVerification": "Publisher abstract reviewed; acoustic details from supplied Google Scholar Labs screenshot; full text not accessed",
+        "recordId": "sound528-khalisha2026",
+        "sourcePages": [],
+        "sourceProvenance": {
+          "reviewedAt": "2026-12-05",
+          "results": {
+            "level": "publisher-abstract",
+            "url": "https://ieeexplore.ieee.org/abstract/document/11567273",
+            "groups": [
+              {
+                "name": "Board game only",
+                "reportedImprovementPercent": 22.3
+              },
+              {
+                "name": "Sound therapy only",
+                "reportedImprovementPercent": 26.6
+              },
+              {
+                "name": "Combined",
+                "reportedImprovementPercent": 24.5
+              }
+            ]
+          },
+          "acoustics": {
+            "level": "user-supplied-secondary-summary",
+            "source": "Google Scholar Labs screenshot, 5 December 2026, 09:14",
+            "description": "Binaural beats centered at 528 and 639 Hz",
+            "provisional": true
+          },
+          "fullTextAccessed": false,
+          "participantCount": null,
+          "absoluteScores": null,
+          "statisticalSignificance": null
+        }
+      },
+      {
+        "id": "ii-sound528-feneberg2020",
+        "title": "Efficacy, Treatment Characteristics, and Biopsychological Mechanisms of Music-Listening Interventions in Reducing Pain (MINTREP): Study Protocol of a Three-Armed Pilot Randomized Controlled Trial",
+        "authors": "Feneberg AC, Kappert MB, Maidhof RM, Doering BK, Olbrich D, Nater UM.",
+        "journal": "Frontiers in Psychiatry",
+        "year": 2020,
+        "doi": "10.3389/fpsyt.2020.518316",
+        "pmid": null,
+        "urls": [
+          "https://doi.org/10.3389/fpsyt.2020.518316"
+        ],
+        "collections": [
+          "sound"
+        ],
+        "origin": "update",
+        "categories": [
+          "Clinical & self-report"
+        ],
+        "targets": [],
+        "kind": "Randomized controlled trial protocol; no outcome results in this publication",
+        "design": "Randomized controlled trial protocol; no outcome results in this publication",
+        "finding": "This protocol plans 90 participants and ten listening sessions comparing frequency-filtered, unmodified and self-selected music. It cites the earlier 444 Hz-tuned piano study and offers useful methods for examining music, stress and pain.",
+        "summary": "This protocol plans 90 participants and ten listening sessions comparing frequency-filtered, unmodified and self-selected music. It cites the earlier 444 Hz-tuned piano study and offers useful methods for examining music, stress and pain.",
+        "limitation": "The proposed filtering spans 50–4,000 Hz. This publication supplies no completed outcome evidence and does not specify a 528 Hz treatment arm. Its planned randomization cannot be counted as a completed 528 Hz RCT.",
+        "quotes": [],
+        "archiveEntries": [],
+        "priority": 1,
+        "stars": 1,
+        "ratingBasis": "Publisher identifies this as a study protocol. Planned masking and allocation are clearly described; the protocol is excluded from completed-trial counts.",
+        "paperTrustAssessment": {
+          "score": 1,
+          "scope": "Paper",
+          "status": "assessed",
+          "randomizedControlledTrial": false,
+          "blinding": "not-confirmed",
+          "peerReviewed": true,
+          "basis": "Publisher identifies this as a study protocol. Planned masking and allocation are clearly described; the protocol is excluded from completed-trial counts.",
+          "sources": [
+            "https://doi.org/10.3389/fpsyt.2020.518316"
+          ],
+          "reviewScope": "Publication-specific methods and results review; separate from a formal risk-of-bias instrument.",
+          "assessedAt": "2026-11-25"
+        },
+        "studyDesignAssessment": {
+          "basis": "Publisher identifies this as a study protocol. Planned masking and allocation are clearly described; the protocol is excluded from completed-trial counts.",
+          "sources": [
+            "https://doi.org/10.3389/fpsyt.2020.518316"
+          ],
+          "reviewedAt": "2026-11-25"
+        },
+        "jadad": {
+          "status": "unassessed",
+          "score": null
+        },
+        "citationCount": null,
+        "evidence": {
+          "trialId": "10.3389/fpsyt.2020.518316",
+          "researchRole": "Methods and protocol context",
+          "sampleSize": null
+        },
+        "sourceType": "Study protocol",
+        "sourceVerification": "Full text reviewed",
+        "recordId": "sound528-feneberg2020",
+        "sourcePages": []
+      }
+    ],
+    "sourceTrustScore": 1,
+    "trustAssessment": {
+      "score": 2,
+      "scope": "Subchapter",
+      "minimumQualifyingStudies": 3,
+      "status": "assessed",
+      "qualifyingRecords": {
+        "double-blind-rct": [],
+        "rct": [
+          "sound528-bozok2026",
+          "hsi-c2e2e55e945231",
+          "sound528-heti2024",
+          "sound528-ravikumar2026"
+        ],
+        "single-blind-rct": [],
+        "peer-reviewed": [
+          "sound528-bozok2026",
+          "hsi-c2e2e55e945231",
+          "sound528-heti2024",
+          "sound528-ravikumar2026",
+          "src-ae3dc0d94fef",
+          "pmid-30414050"
+        ]
+      },
+      "counts": {
+        "double-blind-rct": 0,
+        "rct": 4,
+        "single-blind-rct": 0,
+        "peer-reviewed": 6
+      },
+      "assessedAt": "2026-11-25",
+      "basis": "Four distinct completed RCTs explicitly include 528 Hz. This design badge is separate from certainty of benefit."
+    },
+    "description": "A small, active research field with promising findings for short-term stress and anxiety.",
+    "paragraphs": [
+      "Oxytocin almost doubled within five minutes of listening to 528 Hz music in the 2018 study; the increase with 440 Hz music was not statistically significant. Other studies report reductions in anxiety, cortisol and blood pressure.",
+      "Four randomized controlled trials with 48–162 participants now complement the earlier research, including one reporting blinded outcome assessment. This strengthens the evidence base for promising short-term stress and anxiety effects and potential increased felt connection through oxytocin pathways. The connection benefit remains a hypothesis. Findings remain preliminary: study quality varies, follow-up is limited, and some outcomes show no significant change."
+    ],
+    "paragraphSources": [
+      [
+        {
+          "recordId": "src-ae3dc0d94fef",
+          "label": "Akimoto 2018",
+          "summary": "Oxytocin almost doubled within five minutes of listening to 528 Hz music. The increase with 440 Hz music was not statistically significant. Mean saliva levels rose from 37.57 to 73.58 pg/mL in the 528 Hz condition (p < 0.038). Cortisol also fell later after 528 Hz music.",
+          "limitation": "Nine healthy adults took part. These short-term saliva findings need independent replication in larger samples."
+        },
+        {
+          "recordId": "sound528-ravikumar2026",
+          "label": "Ravikumar 2026"
+        },
+        {
+          "recordId": "hsi-c2e2e55e945231",
+          "label": "Bhoot 2025"
+        }
+      ],
+      []
+    ],
+    "sourceAudit": {
+      "reviewedAt": "2026-11-25",
+      "publications": 12,
+      "addedToTopic": 8,
+      "completedAuthorReportedRCTs": 5,
+      "explicitly528HzRCTs": 4,
+      "randomizedBlockClassification": "unresolved",
+      "protocolPublications": 1,
+      "methodsPending": 1
+    }
+  },
+  "records": [
+    {
+      "id": "sound528-bozok2026",
+      "title": "Acute Music-Frequency Exposure Modulates Salivary Stress and Neurotrophic Markers in Young Adults: A Randomized Controlled Trial",
+      "authors": "Bozok ÜG, Böyük Özcan G, Bayraktar B, Özen D.",
+      "journal": "Brain and Behavior",
+      "year": 2026,
+      "doi": "10.1002/brb3.71452",
+      "pmid": null,
+      "urls": [
+        "https://doi.org/10.1002/brb3.71452"
+      ],
+      "collections": [
+        "sound"
+      ],
+      "origin": "update",
+      "categories": [
+        "Molecular biomarkers",
+        "Clinical & self-report"
+      ],
+      "targets": [],
+      "kind": "Randomized controlled trial; 162 students; three parallel groups",
+      "design": "Randomized controlled trial; 162 students; three parallel groups",
+      "finding": "After 20 minutes of 528 Hz-labelled instrumental music, salivary CREB was higher and GRP78 lower than in the no-music group. Stroop performance did not differ. Table 1 gives 528 Hz and control the same BDNF significance label, despite the more positive abstract.",
+      "summary": "After 20 minutes of 528 Hz-labelled instrumental music, salivary CREB was higher and GRP78 lower than in the no-music group. Stroop performance did not differ. Table 1 gives 528 Hz and control the same BDNF significance label, despite the more positive abstract.",
+      "limitation": "Exploratory salivary measures do not establish brain neuroplasticity, neuroprotection or experienced stress relief. Audio calibration and masking are insufficiently described. The abstract/table disagreement and inconsistent baseline-sampling description reduce confidence.",
+      "quotes": [],
+      "archiveEntries": [],
+      "priority": 1,
+      "stars": 2,
+      "ratingBasis": "The methods report manual permuted-block allocation to 528 Hz music, 432 Hz music or no music (54 per group). All 162 completed the acute assessment. Double blinding is not established; the reported registration label is not an NCT identifier.",
+      "paperTrustAssessment": {
+        "score": 2,
+        "scope": "Paper",
+        "status": "assessed",
+        "randomizedControlledTrial": true,
+        "blinding": "not-confirmed",
+        "peerReviewed": true,
+        "basis": "The methods report manual permuted-block allocation to 528 Hz music, 432 Hz music or no music (54 per group). All 162 completed the acute assessment. Double blinding is not established; the reported registration label is not an NCT identifier.",
+        "sources": [
+          "https://doi.org/10.1002/brb3.71452"
+        ],
+        "reviewScope": "Publication-specific methods and results review; separate from a formal risk-of-bias instrument.",
+        "assessedAt": "2026-11-25"
+      },
+      "studyDesignAssessment": {
+        "basis": "The methods report manual permuted-block allocation to 528 Hz music, 432 Hz music or no music (54 per group). All 162 completed the acute assessment. Double blinding is not established; the reported registration label is not an NCT identifier.",
+        "sources": [
+          "https://doi.org/10.1002/brb3.71452"
+        ],
+        "reviewedAt": "2026-11-25"
+      },
+      "jadad": {
+        "status": "unassessed",
+        "score": null
+      },
+      "citationCount": null,
+      "evidence": {
+        "trialId": "10.1002/brb3.71452",
+        "researchRole": "528 Hz intervention",
+        "sampleSize": 162
+      },
+      "sourceType": "Journal publication",
+      "sourceVerification": "Full text reviewed",
+      "conditions": [
+        "stress"
+      ],
+      "recordId": "sound528-bozok2026",
+      "sourcePages": [],
+      "aliases": [
+        "ii-sound528-bozok2026"
+      ],
+      "agePopulation": {
+        "recordId": "sound528-bozok2026",
+        "collections": [
+          "sound"
+        ],
+        "groups": [
+          "youth",
+          "adults"
+        ],
+        "reportedAges": "18–25 years",
+        "youthScope": "included",
+        "sourceURL": "https://doi.org/10.1002/brb3.71452",
+        "basisType": "25 November 2026 publication review; title-only age class for methods-pending IEEE record"
+      },
+      "ageGroups": [
+        "youth",
+        "adults"
+      ]
+    },
+    {
+      "id": "hsi-c2e2e55e945231",
+      "title": "Effect of OM Chanting of 528Hz Frequency on Heart Rate Variability, Psychological Wellbeing, and Quality of Sleep in Patients of Hypertension: A Randomised Controlled Trial",
+      "authors": "Bhoot A, Chowdhury AB, Shah H, Vaishnav B.",
+      "journal": "Annals of Neurosciences",
+      "year": 2025,
+      "doi": "10.1177/09727531251390261",
+      "pmid": "41395351",
+      "urls": [
+        "https://doi.org/10.1177/09727531251390261",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700779/"
+      ],
+      "collections": [
+        "general",
+        "sound"
+      ],
+      "categories": [
+        "Clinical & self-report",
+        "Heart rate & autonomic"
+      ],
+      "targets": [],
+      "origin": "update",
+      "design": "Randomized controlled trial; 60 patients; 55 completed four weeks",
+      "kind": "Randomized controlled trial; 60 patients; 55 completed four weeks",
+      "finding": "Fifteen minutes of daily listening to 528 Hz OM chanting plus standard care produced promising blood-pressure and perceived-stress results against standard care. Pulse and systolic-pressure time-by-group interactions were significant; SDNN and RMSSD interactions were not. Between-group sleep and total wellbeing differences were not significant.",
+      "limitation": "The study evaluates a chanting-and-listening practice. There is no matched recording at another tuning, and five participants were lost to follow-up. Multiple outcomes and differing statistical results limit a broad claim of improved autonomic function or sleep.",
+      "quotes": [],
+      "archiveEntries": [],
+      "citationCount": null,
+      "priority": 1,
+      "paperTrustAssessment": {
+        "score": 2,
+        "scope": "Paper",
+        "status": "assessed",
+        "randomizedControlledTrial": true,
+        "blinding": "not-confirmed",
+        "peerReviewed": true,
+        "basis": "WINPEPI software allocated 30 patients per group. Standard care was the comparator. Participant and assessor masking were not established. Full-text tables were checked alongside the abstract.",
+        "sources": [
+          "https://doi.org/10.1177/09727531251390261",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700779/"
+        ],
+        "reviewScope": "Publication-specific methods and results review; separate from a formal risk-of-bias instrument.",
+        "assessedAt": "2026-11-25"
+      },
+      "jadad": {
+        "status": "unassessed",
+        "score": null
+      },
+      "sourceReferences": [
+        {
+          "ref": "NPL-108",
+          "recordId": "hsi-c2e2e55e945231",
+          "sourceType": "Journal publication",
+          "title": "Effect of OM Chanting of 528Hz Frequency on Heart Rate Variability, Psychological Wellbeing, and Quality of Sleep in Patients of Hypertension: A Randomised Controlled Trial.",
+          "authors": "Bhoot A, Chowdhury AB, Shah H, Vaishnav B.",
+          "year": 2025,
+          "journal": "Annals of neurosciences",
+          "doi": "10.1177/09727531251390261",
+          "pmid": "41395351",
+          "pmcid": "PMC12700779",
+          "patentNumber": null,
+          "originalAssignee": null,
+          "originalCitation": "OM Chanting 528 Hz RCT (2024). \"Effect of OM Chanting of 528Hz Frequency on Heart Rate Variability, Psychological Wellbeing, and Quality of Sleep in Patients of Hypertension.\" PMC (PMC12700779)",
+          "originalSection": "528 Hz Sound Frequency and Oxytocin Modulation",
+          "metadataStatus": "metadata-matched",
+          "claimReview": "Not independently appraised",
+          "sourceURL": "https://www.notion.so/3807b9c99c5680599be7d8337c817b15",
+          "publicationURL": "https://pubmed.ncbi.nlm.nih.gov/41395351/",
+          "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=PMCID%3APMC12700779&format=json&resultType=core&pageSize=4",
+          "corrections": [
+            "Published title reconciled with the metadata record.",
+            "Author attribution differs from the public metadata; canonical authors are shown in source details."
+          ],
+          "topicId": null,
+          "role": "Related context in complete bibliography"
+        }
+      ],
+      "sourceCollection": "Hyperspectral Imaging · patent section 2.4",
+      "sourceVerification": "Full text reviewed",
+      "sourceType": "Journal publication",
+      "summary": "Fifteen minutes of daily listening to 528 Hz OM chanting plus standard care produced promising blood-pressure and perceived-stress results against standard care. Pulse and systolic-pressure time-by-group interactions were significant; SDNN and RMSSD interactions were not. Between-group sleep and total wellbeing differences were not significant.",
+      "stars": 2,
+      "ratingBasis": "WINPEPI software allocated 30 patients per group. Standard care was the comparator. Participant and assessor masking were not established. Full-text tables were checked alongside the abstract.",
+      "studyDesignAssessment": {
+        "basis": "WINPEPI software allocated 30 patients per group. Standard care was the comparator. Participant and assessor masking were not established. Full-text tables were checked alongside the abstract.",
+        "sources": [
+          "https://doi.org/10.1177/09727531251390261",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700779/"
+        ],
+        "reviewedAt": "2026-11-25"
+      },
+      "evidence": {
+        "trialId": "10.1177/09727531251390261",
+        "researchRole": "528 Hz intervention",
+        "sampleSize": 60
+      },
+      "recordId": "hsi-c2e2e55e945231",
+      "sourcePages": [],
+      "aliases": [
+        "ii-hsi-c2e2e55e945231"
+      ],
+      "conditions": [
+        "stress",
+        "sleep"
+      ],
+      "agePopulation": {
+        "recordId": "hsi-c2e2e55e945231",
+        "collections": [
+          "general"
+        ],
+        "groups": [
+          "not-specified"
+        ],
+        "reportedAges": null,
+        "youthScope": null,
+        "sourceURL": null,
+        "basisType": "not-specified"
+      },
+      "ageGroups": [
+        "not-specified"
+      ]
+    },
+    {
+      "id": "sound528-heti2024",
+      "title": "528Hz: The Sound Of Tranquillity And Its Effect On Anxiety",
+      "authors": "Heti M, Yeshaswini V.",
+      "journal": "Revista Electrónica de Veterinaria",
+      "year": 2024,
+      "doi": "10.69980/redvet.v25i1S.787",
+      "pmid": null,
+      "urls": [
+        "https://doi.org/10.69980/redvet.v25i1S.787",
+        "https://veterinaria.org/index.php/REDVET/article/download/787/500/",
+        "https://www.cabidigitallibrary.org/doi/full/10.5555/20240419729"
+      ],
+      "collections": [
+        "sound"
+      ],
+      "origin": "update",
+      "categories": [
+        "Clinical & self-report"
+      ],
+      "targets": [],
+      "kind": "Reported randomized controlled experiment; 48 analysed; single session",
+      "design": "Reported randomized controlled experiment; 48 analysed; single session",
+      "finding": "A three-minute exposure described as a pure 528 Hz tone was compared with neutral reading. Mean state-anxiety scores fell by 4.63 points in the sound group and 0.83 in controls; the reported time-by-group interaction was p = .036.",
+      "summary": "A three-minute exposure described as a pure 528 Hz tone was compared with neutral reading. Mean state-anxiety scores fell by 4.63 points in the sound group and 0.83 in controls; the reported time-by-group interaction was p = .036.",
+      "limitation": "Random sequence generation and concealment are unspecified. Participant-flow arithmetic, outlier handling, STAI descriptions and statistical reporting contain inconsistencies. No biomarkers or sustained outcomes were measured. Treat this as a low-confidence preliminary result.",
+      "quotes": [],
+      "archiveEntries": [],
+      "priority": 1,
+      "stars": 2,
+      "ratingBasis": "The full paper explicitly reports random allocation to two groups of 24. Its design meets the library RCT category, while serious reporting weaknesses remain.",
+      "paperTrustAssessment": {
+        "score": 2,
+        "scope": "Paper",
+        "status": "assessed",
+        "randomizedControlledTrial": true,
+        "blinding": "not-confirmed",
+        "peerReviewed": true,
+        "basis": "The full paper explicitly reports random allocation to two groups of 24. Its design meets the library RCT category, while serious reporting weaknesses remain.",
+        "sources": [
+          "https://doi.org/10.69980/redvet.v25i1S.787",
+          "https://veterinaria.org/index.php/REDVET/article/download/787/500/",
+          "https://www.cabidigitallibrary.org/doi/full/10.5555/20240419729"
+        ],
+        "reviewScope": "Publication-specific methods and results review; separate from a formal risk-of-bias instrument.",
+        "assessedAt": "2026-11-25"
+      },
+      "studyDesignAssessment": {
+        "basis": "The full paper explicitly reports random allocation to two groups of 24. Its design meets the library RCT category, while serious reporting weaknesses remain.",
+        "sources": [
+          "https://doi.org/10.69980/redvet.v25i1S.787",
+          "https://veterinaria.org/index.php/REDVET/article/download/787/500/",
+          "https://www.cabidigitallibrary.org/doi/full/10.5555/20240419729"
+        ],
+        "reviewedAt": "2026-11-25"
+      },
+      "jadad": {
+        "status": "unassessed",
+        "score": null
+      },
+      "citationCount": null,
+      "evidence": {
+        "trialId": "10.69980/redvet.v25i1S.787",
+        "researchRole": "528 Hz intervention",
+        "sampleSize": 48
+      },
+      "sourceType": "Journal publication",
+      "sourceVerification": "Full text reviewed",
+      "conditions": [
+        "anxiety"
+      ],
+      "recordId": "sound528-heti2024",
+      "sourcePages": [],
+      "aliases": [
+        "ii-sound528-heti2024"
+      ],
+      "agePopulation": {
+        "recordId": "sound528-heti2024",
+        "collections": [
+          "sound"
+        ],
+        "groups": [
+          "not-specified"
+        ],
+        "reportedAges": null,
+        "youthScope": null,
+        "sourceURL": "https://doi.org/10.69980/redvet.v25i1S.787",
+        "basisType": "25 November 2026 publication review; title-only age class for methods-pending IEEE record"
+      },
+      "ageGroups": [
+        "not-specified"
+      ]
+    },
+    {
+      "id": "sound528-ravikumar2026",
+      "title": "Effects of a Sound-Based Meditative Intervention on Anxiety, Depression, Salivary Cortisol Levels, and Blood Pressure: A Randomized Controlled Trial",
+      "authors": "Ravikumar H, Sathyanarayanan S.",
+      "journal": "Cureus",
+      "year": 2026,
+      "doi": "10.7759/cureus.115693",
+      "pmid": null,
+      "urls": [
+        "https://doi.org/10.7759/cureus.115693",
+        "https://assets.cureus.com/uploads/original_article/pdf/465976/20260903-1742260-urf4g2.pdf"
+      ],
+      "collections": [
+        "sound"
+      ],
+      "origin": "update",
+      "categories": [
+        "Molecular biomarkers",
+        "Clinical & self-report",
+        "Heart rate & autonomic"
+      ],
+      "targets": [],
+      "kind": "Randomized controlled trial; 100 adults; four weeks; blinded blood-pressure and laboratory assessors",
+      "design": "Randomized controlled trial; 100 adults; four weeks; blinded blood-pressure and laboratory assessors",
+      "finding": "Daily sound meditation incorporating recorded 528 Hz audio and acoustic instruments outperformed remotely delivered music on anxiety, depression, salivary cortisol and blood pressure. Adjusted differences included HADS anxiety −2.55 points (95% CI −3.62 to −1.48) and cortisol −2.54 nmol/L (−2.95 to −2.13).",
+      "summary": "Daily sound meditation incorporating recorded 528 Hz audio and acoustic instruments outperformed remotely delivered music on anxiety, depression, salivary cortisol and blood pressure. Adjusted differences included HADS anxiety −2.55 points (95% CI −3.62 to −1.48) and cortisol −2.54 nmol/L (−2.95 to −2.13).",
+      "limitation": "In-person group meditation, instruments, equipment and extra home practice differed from the online control. Their contributions cannot be separated. Follow-up ended at four weeks, acoustic calibration was incomplete, and the registered POMS-SF outcome was omitted.",
+      "quotes": [],
+      "archiveEntries": [],
+      "priority": 1,
+      "stars": 2,
+      "ratingBasis": "Lottery allocation assigned 50 participants per arm; all completed follow-up. Baseline-adjusted ANCOVA and Holm correction were reported. Blood-pressure and laboratory assessors were blinded. The paper also reports participant blinding, but its implementation is unclear because the intervention was delivered in person and the control remotely.",
+      "paperTrustAssessment": {
+        "score": 2,
+        "scope": "Paper",
+        "status": "assessed",
+        "randomizedControlledTrial": true,
+        "blinding": "assessor-masked",
+        "peerReviewed": true,
+        "basis": "Lottery allocation assigned 50 participants per arm; all completed follow-up. Baseline-adjusted ANCOVA and Holm correction were reported. Blood-pressure and laboratory assessors were blinded. The paper also reports participant blinding, but its implementation is unclear because the intervention was delivered in person and the control remotely.",
+        "sources": [
+          "https://doi.org/10.7759/cureus.115693",
+          "https://assets.cureus.com/uploads/original_article/pdf/465976/20260903-1742260-urf4g2.pdf"
+        ],
+        "reviewScope": "Publication-specific methods and results review; separate from a formal risk-of-bias instrument.",
+        "assessedAt": "2026-11-25"
+      },
+      "studyDesignAssessment": {
+        "basis": "Lottery allocation assigned 50 participants per arm; all completed follow-up. Baseline-adjusted ANCOVA and Holm correction were reported. Blood-pressure and laboratory assessors were blinded. The paper also reports participant blinding, but its implementation is unclear because the intervention was delivered in person and the control remotely.",
+        "sources": [
+          "https://doi.org/10.7759/cureus.115693",
+          "https://assets.cureus.com/uploads/original_article/pdf/465976/20260903-1742260-urf4g2.pdf"
+        ],
+        "reviewedAt": "2026-11-25",
+        "maskingRoles": {
+          "participants": "Reported blinded; implementation unclear because delivery settings differed",
+          "blood-pressure assessors": "Blinded to group allocation",
+          "cortisol laboratory personnel": "Blinded to group allocation"
+        }
+      },
+      "jadad": {
+        "status": "unassessed",
+        "score": null
+      },
+      "citationCount": null,
+      "evidence": {
+        "trialId": "CTRI/2025/01/078996",
+        "researchRole": "528 Hz intervention",
+        "sampleSize": 100
+      },
+      "sourceType": "Journal publication",
+      "sourceVerification": "Full text reviewed",
+      "conditions": [
+        "stress",
+        "anxiety",
+        "depression"
+      ],
+      "recordId": "sound528-ravikumar2026",
+      "sourcePages": [],
+      "aliases": [
+        "ii-sound528-ravikumar2026"
+      ],
+      "agePopulation": {
+        "recordId": "sound528-ravikumar2026",
+        "collections": [
+          "sound"
+        ],
+        "groups": [
+          "youth",
+          "adults",
+          "older-adults"
+        ],
+        "reportedAges": "Eligibility: 21–65 years",
+        "youthScope": "included",
+        "sourceURL": "https://doi.org/10.7759/cureus.115693",
+        "basisType": "25 November 2026 publication review; title-only age class for methods-pending IEEE record"
+      },
+      "ageGroups": [
+        "youth",
+        "adults",
+        "older-adults"
+      ]
+    },
+    {
+      "id": "src-ae3dc0d94fef",
+      "title": "Effect of 528 Hz Music on the Endocrine System and Autonomic Nervous System",
+      "collections": [
+        "sound"
+      ],
+      "origin": "archive",
+      "urls": [
+        "https://www.scirp.org/pdf/Health_2018090514214117.pdf",
+        "https://doi.org/10.4236/health.2018.109088"
+      ],
+      "doi": "10.4236/health.2018.109088",
+      "journal": "Health",
+      "year": 2018,
+      "kind": "Source record",
+      "originalNote": "“ In the 528 Hz condition , mean levels of cortisol significantly decreased , chromogranin A tended to decrease , and oxytocin doubled after only 5 minutes of music exposure . However, no significant change was observed in any salivary biomarkers in the 440 Hz condition.”\n\nThe influence of music on the autonomic nervous system and endocrine system varies depending on the frequency of the music, and furthermore, that 528 Hz music has an especially strong stress-reducing effect , even following only five minutes of exposure .”",
+      "sourceText": "“ In the 528 Hz condition , mean levels of cortisol significantly decreased , chromogranin A tended\nto decrease , and oxytocin doubled after only 5 minutes of music exposure . However, no\nsignificant change was observed in any salivary biomarkers in the 440 Hz condition.”\nThe influence of music on the autonomic nervous system and endocrine system varies depending\non the frequency of the music, and furthermore, that 528 Hz music has an especially strong\nstress-reducing effect , even following only five minutes of exposure .”\nEffect of 528 Hz Music on the Endocrine System and Autonomic Nervous System\nScientific Research Publishing\nhttps://www.scirp.org/pdf/Health_2018090514214117.pdf\ncitations: 4",
+      "sourceDesign": null,
+      "historicalCitationCount": "citations: 4",
+      "sourceSection": "ii. 528hz modulates gene expression, increasing oxytocin, regenerating brain tissue and treating alcohol addicted cell damage.",
+      "sourceSectionPage": 15,
+      "provenance": [
+        {
+          "collection": "sound",
+          "pages": [
+            15
+          ]
+        }
+      ],
+      "verification": "Imported source; article appraisal pending",
+      "stars": 1,
+      "ratingBasis": "Small crossover study; participants were not told the tuning. Randomized order and double blinding were not established.",
+      "designStars": null,
+      "sourceGrade": 1,
+      "targets": [
+        "OXT"
+      ],
+      "categories": [
+        "Molecular biomarkers",
+        "Heart rate & autonomic"
+      ],
+      "priority": 1,
+      "measurement": "Not independently appraised; topic tags describe the source text.",
+      "archiveEntries": [
+        {
+          "collection": "sound",
+          "pages": [
+            15
+          ],
+          "title": "Effect of 528 Hz Music on the Endocrine System and Autonomic Nervous System",
+          "originalNote": "“ In the 528 Hz condition , mean levels of cortisol significantly decreased , chromogranin A tended to decrease , and oxytocin doubled after only 5 minutes of music exposure . However, no significant change was observed in any salivary biomarkers in the 440 Hz condition.”\n\nThe influence of music on the autonomic nervous system and endocrine system varies depending on the frequency of the music, and furthermore, that 528 Hz music has an especially strong stress-reducing effect , even following only five minutes of exposure .”",
+          "sourceText": "“ In the 528 Hz condition , mean levels of cortisol significantly decreased , chromogranin A tended\nto decrease , and oxytocin doubled after only 5 minutes of music exposure . However, no\nsignificant change was observed in any salivary biomarkers in the 440 Hz condition.”\nThe influence of music on the autonomic nervous system and endocrine system varies depending\non the frequency of the music, and furthermore, that 528 Hz music has an especially strong\nstress-reducing effect , even following only five minutes of exposure .”\nEffect of 528 Hz Music on the Endocrine System and Autonomic Nervous System\nScientific Research Publishing\nhttps://www.scirp.org/pdf/Health_2018090514214117.pdf\ncitations: 4",
+          "urls": [
+            "https://www.scirp.org/pdf/Health_2018090514214117.pdf"
+          ],
+          "sourceDesign": null,
+          "designStars": null,
+          "section": "ii. 528hz modulates gene expression, increasing oxytocin, regenerating brain tissue and treating alcohol addicted cell damage.",
+          "sectionPage": 15,
+          "sectionGrade": 1,
+          "historicalCitationCount": "citations: 4"
+        }
+      ],
+      "sourceTitle": "Effect of 528 Hz Music on the Endocrine System and Autonomic Nervous System",
+      "publicationStatus": "Published",
+      "paperTrustAssessment": {
+        "score": 1,
+        "scope": "Paper",
+        "status": "assessed",
+        "randomizedControlledTrial": false,
+        "blinding": "participant-masked",
+        "peerReviewed": true,
+        "basis": "Small crossover study; participants were not told the tuning. Randomized order and double blinding were not established.",
+        "sources": [
+          "https://doi.org/10.4236/health.2018.109088"
+        ],
+        "assessedAt": "2026-11-25"
+      },
+      "legacyArticleStars": null,
+      "legacyRatingBasis": "Unrated until publication and study design are checked.",
+      "authors": "Akimoto K, Hu A, Yamaguchi T, Kobayashi H.",
+      "summary": "Oxytocin almost doubled within five minutes of listening to 528 Hz music. The increase with 440 Hz music was not statistically significant. Mean saliva levels rose from 37.57 to 73.58 pg/mL in the 528 Hz condition (p < 0.038). Cortisol also fell later after 528 Hz music.",
+      "limitation": "Nine healthy adults took part. These short-term saliva findings need independent replication in larger samples.",
+      "design": "Small participant-masked crossover study",
+      "recordId": "src-ae3dc0d94fef",
+      "quotes": [],
+      "citationCount": 4,
+      "sourcePages": [
+        15
+      ],
+      "pmid": null,
+      "aliases": [
+        "ii-src-ae3dc0d94fef"
+      ],
+      "summarySource": {
+        "name": "I AM portal",
+        "url": "https://doi.org/10.4236/health.2018.109088",
+        "reviewedAt": "2026-08-15"
+      },
+      "quotationReview": {
+        "basis": "Original extracts remain in the archived source record; current display uses the checked summary.",
+        "reviewedAt": "2026-11-25"
+      },
+      "conditions": [],
+      "agePopulation": {
+        "recordId": "src-ae3dc0d94fef",
+        "collections": [
+          "sound"
+        ],
+        "groups": [
+          "not-specified"
+        ],
+        "reportedAges": null,
+        "youthScope": null,
+        "sourceURL": null,
+        "basisType": "not-specified",
+        "summary": "Oxytocin almost doubled within five minutes of listening to 528 Hz music. The increase with 440 Hz music was not statistically significant. Mean saliva levels rose from 37.57 to 73.58 pg/mL in the 528 Hz condition (p < 0.038). Cortisol also fell later after 528 Hz music.",
+        "limitation": "Nine healthy adults took part. These short-term saliva findings need independent replication in larger samples."
+      },
+      "ageGroups": [
+        "not-specified"
+      ]
+    },
+    {
+      "id": "pmid-30414050",
+      "title": "Influence of various intensities of 528 Hz sound-wave in production of testosterone in rat’s brain and analysis of behavioral changes",
+      "collections": [
+        "sound",
+        "general"
+      ],
+      "origin": "archive",
+      "urls": [
+        "https://link.springer.com/article/10.1007/s13258-018-0753-6"
+      ],
+      "doi": "10.1007/s13258-018-0753-6",
+      "journal": "Genes and Genomics",
+      "year": 2019,
+      "kind": "Journal article",
+      "originalNote": "“sound waves with 528 Hz frequency in 100 dB intensity induce testosterone production in brain by enhancing StAR and SF-1 and reducing P450 aromatase gene expression.”\n\n“Frequency of 528 Hz also reduces total concentration of reactive oxidative species in brain tissue.”\n\n“Prolonged exposure to this sound wave showed reduction of anxiety related behaviors in rats. The results reveal that reduced anxiety is related to increased concentration of testosterone in brain. This study may lead to ascertain a possible therapy in which sounds may be utilized to reduce anxiety in individual.”",
+      "sourceText": "“sound waves with 528 Hz frequency in 100 dB intensity induce testosterone production in brain by\nenhancing StAR and SF-1 and reducing P450 aromatase gene expression.”\n“Frequency of 528 Hz also reduces total concentration of reactive oxidative species in brain tissue.”\n“Prolonged exposure to this sound wave showed reduction of anxiety related behaviors in rats. The\nresults reveal that reduced anxiety is related to increased concentration of testosterone in brain.\nThis study may lead to ascertain a possible therapy in which sounds may be utilized to reduce\nanxiety in individual.”\nInfluence of various intensities of 528 Hz sound-wave in production of testosterone in rat’s\nbrain and analysis of behavioral changes\nGenes and Genomics\nhttps://link.springer.com/article/10.1007/s13258-018-0753-6\ncitations:",
+      "sourceDesign": null,
+      "historicalCitationCount": "citations:",
+      "sourceSection": "ii. 528hz modulates gene expression, increasing oxytocin, regenerating brain tissue and treating alcohol addicted cell damage.",
+      "sourceSectionPage": 15,
+      "provenance": [
+        {
+          "collection": "sound",
+          "pages": [
+            15
+          ]
+        }
+      ],
+      "verification": "Publication identity and indexed methods checked; full-paper appraisal pending",
+      "stars": 1,
+      "ratingBasis": "Indexed peer-reviewed research; a qualifying randomized controlled design is not established in the reviewed record.",
+      "designStars": null,
+      "sourceGrade": 1,
+      "targets": [],
+      "categories": [
+        "Gene expression",
+        "Brain & nervous system",
+        "Clinical & self-report"
+      ],
+      "priority": 0,
+      "measurement": "Not independently appraised; topic tags describe the source text.",
+      "archiveEntries": [
+        {
+          "collection": "sound",
+          "pages": [
+            15
+          ],
+          "title": "Influence of various intensities of 528 Hz sound-wave in production of testosterone in rat’s brain and analysis of behavioral changes",
+          "originalNote": "“sound waves with 528 Hz frequency in 100 dB intensity induce testosterone production in brain by enhancing StAR and SF-1 and reducing P450 aromatase gene expression.”\n\n“Frequency of 528 Hz also reduces total concentration of reactive oxidative species in brain tissue.”\n\n“Prolonged exposure to this sound wave showed reduction of anxiety related behaviors in rats. The results reveal that reduced anxiety is related to increased concentration of testosterone in brain. This study may lead to ascertain a possible therapy in which sounds may be utilized to reduce anxiety in individual.”",
+          "sourceText": "“sound waves with 528 Hz frequency in 100 dB intensity induce testosterone production in brain by\nenhancing StAR and SF-1 and reducing P450 aromatase gene expression.”\n“Frequency of 528 Hz also reduces total concentration of reactive oxidative species in brain tissue.”\n“Prolonged exposure to this sound wave showed reduction of anxiety related behaviors in rats. The\nresults reveal that reduced anxiety is related to increased concentration of testosterone in brain.\nThis study may lead to ascertain a possible therapy in which sounds may be utilized to reduce\nanxiety in individual.”\nInfluence of various intensities of 528 Hz sound-wave in production of testosterone in rat’s\nbrain and analysis of behavioral changes\nGenes and Genomics\nhttps://link.springer.com/article/10.1007/s13258-018-0753-6\ncitations:",
+          "urls": [
+            "https://link.springer.com/article/10.1007/s13258-018-0753-6"
+          ],
+          "sourceDesign": null,
+          "designStars": null,
+          "section": "ii. 528hz modulates gene expression, increasing oxytocin, regenerating brain tissue and treating alcohol addicted cell damage.",
+          "sectionPage": 15,
+          "sectionGrade": 1,
+          "historicalCitationCount": "citations:"
+        }
+      ],
+      "sourceTitle": "Influence of various intensities of 528 Hz sound-wave in production of testosterone in rat’s brain and analysis of behavioral changes",
+      "pmid": "30414050",
+      "published": "2018-11-09",
+      "authors": "Babayi Daylari T, Riazi GH, Pooyan S, Fathi E, Hedayati Katouli F.",
+      "publicationTypes": [
+        "Journal Article"
+      ],
+      "verifiedAt": "2026-10-21",
+      "publicationStatus": "PubMed-indexed publication",
+      "retracted": false,
+      "ratingScope": "Study-design shorthand, not a risk-of-bias or certainty assessment.",
+      "paperTrustAssessment": {
+        "score": 1,
+        "scope": "Paper",
+        "status": "assessed",
+        "randomizedControlledTrial": null,
+        "blinding": "not-confirmed",
+        "peerReviewed": true,
+        "basis": "Indexed peer-reviewed research; a qualifying randomized controlled design is not established in the reviewed record.",
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30414050/",
+          "https://doi.org/10.1007/s13258-018-0753-6",
+          "https://link.springer.com/article/10.1007/s13258-018-0753-6"
+        ],
+        "reviewScope": "Existing publication-specific assessments and bibliographic indexing; no blanket full-text appraisal.",
+        "assessedAt": "2026-10-27"
+      },
+      "legacyArticleStars": 1,
+      "legacyRatingBasis": "Indexed journal paper; blinded-RCT criteria are not confirmed in the retrieved record.",
+      "sourceReferences": [
+        {
+          "ref": "NPL-107",
+          "recordId": "pmid-30414050",
+          "sourceType": "Journal publication",
+          "title": "Influence of various intensities of 528 Hz sound-wave in production of testosterone in rat's brain and analysis of behavioral changes.",
+          "authors": "Babayi Daylari T, Riazi GH, Pooyan S, Fathi E, Hedayati Katouli F.",
+          "year": 2019,
+          "journal": "Genes & genomics",
+          "doi": "10.1007/s13258-018-0753-6",
+          "pmid": "30414050",
+          "pmcid": null,
+          "patentNumber": null,
+          "originalAssignee": null,
+          "originalCitation": "Babayi Daylari M et al. (2019). \"Influence of various intensities of 528 Hz sound-wave in production of testosterone in rat's brain and analysis of behavioral changes.\" Genes & Genomics (Springer)",
+          "originalSection": "528 Hz Sound Frequency and Oxytocin Modulation",
+          "metadataStatus": "metadata-matched",
+          "claimReview": "Not independently appraised",
+          "sourceURL": "https://www.notion.so/3807b9c99c5680599be7d8337c817b15",
+          "publicationURL": "https://pubmed.ncbi.nlm.nih.gov/30414050/",
+          "metadataURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Influence+of+various+intensities+of+528+Hz+sound-wave+in+production+of+testosterone+in+rat%27s+brain+and+analysis+of+behavioral+changes%22&format=json&resultType=core&pageSize=4",
+          "corrections": [],
+          "topicId": null,
+          "role": "Related context in complete bibliography"
+        }
+      ],
+      "sourceCollection": "Hyperspectral Imaging · patent section 2.4",
+      "sourceVerification": "Bibliographic metadata matched; scientific claims await appraisal.",
+      "sourceType": "Journal publication",
+      "summary": "Rat-brain and behavioural research examines 528 Hz exposure at different sound intensities.",
+      "limitation": "Animal tissue and behavioural findings provide mechanistic context; they do not establish human treatment effects. The reported 100 dB condition is not a recommended human listening level.",
+      "design": "Preclinical rat experiment",
+      "recordId": "pmid-30414050",
+      "quotes": [
+        [
+          {
+            "text": "“sound waves with 528 Hz frequency in 100 dB intensity induce testosterone production in brain by enhancing StAR and SF-1 and reducing P450 aromatase gene expression.”",
+            "emphasis": false
+          }
+        ],
+        [
+          {
+            "text": "“Frequency of 528 Hz also reduces total concentration of reactive oxidative species in brain tissue.”",
+            "emphasis": false
+          }
+        ],
+        [
+          {
+            "text": "“Prolonged exposure to this sound wave showed reduction of anxiety related behaviors in rats. The results reveal that reduced anxiety is related to increased concentration of testosterone in brain. This study may lead to ascertain a possible therapy in which sounds may be utilized to reduce anxiety in individual.”",
+            "emphasis": false
+          }
+        ]
+      ],
+      "citationCount": null,
+      "sourcePages": [
+        15
+      ],
+      "aliases": [
+        "ii-pmid-30414050"
+      ],
+      "conditions": [],
+      "agePopulation": {
+        "recordId": "pmid-30414050",
+        "collections": [
+          "sound",
+          "general"
+        ],
+        "groups": [
+          "not-specified"
+        ],
+        "reportedAges": null,
+        "youthScope": null,
+        "sourceURL": null,
+        "basisType": "not-specified"
+      },
+      "ageGroups": [
+        "not-specified"
+      ]
+    },
+    {
+      "id": "src-76124b78a2d9",
+      "title": "The Effects of 528 Hz Sound Wave to Reduce Cell Death in Human Astrocyte Primary Cell Culture Treated with Ethanol",
+      "collections": [
+        "sound",
+        "general"
+      ],
+      "origin": "archive",
+      "urls": [
+        "https://www.omicsonline.org/open-access/the-effects-of-528-hz-sound-wave-to-reduce-cell-death-in-human-astrocyteprimary-cell-culture-treated-with-ethanol-2155-6105-1000335.php?aid=91771"
+      ],
+      "doi": null,
+      "journal": "Journal of Addiction Research & Therapy",
+      "year": null,
+      "kind": "Source record",
+      "originalNote": "“The current results show that in IC50 of ethanol, the frequency of 528 Hz increased cells viability about 20% and the level of ROS production has been reduced up to 100%.”\n\n“In this research the complex effects of two agents such as ethanol along with 528 Hz sound wave was studied and results of human astrocyte cell culture exposed with ethanol and 528 Hz sound wave showed that the ethanol damages reduced by the sound wave and therefore it can be useful for alcohol addicted peoples.”\n\n“The neural changes induced by alcohol consumption may be related to the disorder of signaling pathways such as protein expression and gene transcription at the cellular level. Therefore, the use of these sound waves can be useful to reduce the toxic effects of ethanol on astrocytes cells culture.”",
+      "sourceText": "“The current results show that in IC50 of ethanol, the frequency of 528 Hz increased cells viability\nabout 20% and the level of ROS production has been reduced up to 100%.”\n“In this research the complex effects of two agents such as ethanol along with 528 Hz sound wave\nwas studied and results of human astrocyte cell culture exposed with ethanol and 528 Hz sound\nwave showed that the ethanol damages reduced by the sound wave and therefore it can be useful\nfor alcohol addicted peoples.”\n“The neural changes induced by alcohol consumption may be related to the disorder of signaling\npathways such as protein expression and gene transcription at the cellular level. Therefore, the use\nof these sound waves can be useful to reduce the toxic effects of ethanol on astrocytes cells\nculture.”\nThe Effects of 528 Hz Sound Wave to Reduce Cell Death in Human Astrocyte Primary Cell\nCulture Treated with Ethanol\nJournal of Addiction Research & Therapy\nhttps://www.omicsonline.org/open-access/the-effects-of-528-hz-sound-wave-to-reduce-cell-death-in\n-human-astrocyteprimary-cell-culture-treated-with-ethanol-2155-6105-1000335.php?aid=91771\nCitations: 2",
+      "sourceDesign": null,
+      "historicalCitationCount": "Citations: 2",
+      "sourceSection": "ii. 528hz modulates gene expression, increasing oxytocin, regenerating brain tissue and treating alcohol addicted cell damage.",
+      "sourceSectionPage": 15,
+      "provenance": [
+        {
+          "collection": "sound",
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "verification": "Imported source; article appraisal pending",
+      "stars": null,
+      "ratingBasis": "Publication-specific design or publication status remains unconfirmed.",
+      "designStars": null,
+      "sourceGrade": 1,
+      "targets": [],
+      "categories": [
+        "Brain & nervous system"
+      ],
+      "priority": 1,
+      "measurement": "Not independently appraised; topic tags describe the source text.",
+      "archiveEntries": [
+        {
+          "collection": "sound",
+          "pages": [
+            16
+          ],
+          "title": "The Effects of 528 Hz Sound Wave to Reduce Cell Death in Human Astrocyte Primary Cell Culture Treated with Ethanol",
+          "originalNote": "“The current results show that in IC50 of ethanol, the frequency of 528 Hz increased cells viability about 20% and the level of ROS production has been reduced up to 100%.”\n\n“In this research the complex effects of two agents such as ethanol along with 528 Hz sound wave was studied and results of human astrocyte cell culture exposed with ethanol and 528 Hz sound wave showed that the ethanol damages reduced by the sound wave and therefore it can be useful for alcohol addicted peoples.”\n\n“The neural changes induced by alcohol consumption may be related to the disorder of signaling pathways such as protein expression and gene transcription at the cellular level. Therefore, the use of these sound waves can be useful to reduce the toxic effects of ethanol on astrocytes cells culture.”",
+          "sourceText": "“The current results show that in IC50 of ethanol, the frequency of 528 Hz increased cells viability\nabout 20% and the level of ROS production has been reduced up to 100%.”\n“In this research the complex effects of two agents such as ethanol along with 528 Hz sound wave\nwas studied and results of human astrocyte cell culture exposed with ethanol and 528 Hz sound\nwave showed that the ethanol damages reduced by the sound wave and therefore it can be useful\nfor alcohol addicted peoples.”\n“The neural changes induced by alcohol consumption may be related to the disorder of signaling\npathways such as protein expression and gene transcription at the cellular level. Therefore, the use\nof these sound waves can be useful to reduce the toxic effects of ethanol on astrocytes cells\nculture.”\nThe Effects of 528 Hz Sound Wave to Reduce Cell Death in Human Astrocyte Primary Cell\nCulture Treated with Ethanol\nJournal of Addiction Research & Therapy\nhttps://www.omicsonline.org/open-access/the-effects-of-528-hz-sound-wave-to-reduce-cell-death-in\n-human-astrocyteprimary-cell-culture-treated-with-ethanol-2155-6105-1000335.php?aid=91771\nCitations: 2",
+          "urls": [
+            "https://www.omicsonline.org/open-access/the-effects-of-528-hz-sound-wave-to-reduce-cell-death-in-human-astrocyteprimary-cell-culture-treated-with-ethanol-2155-6105-1000335.php?aid=91771"
+          ],
+          "sourceDesign": null,
+          "designStars": null,
+          "section": "ii. 528hz modulates gene expression, increasing oxytocin, regenerating brain tissue and treating alcohol addicted cell damage.",
+          "sectionPage": 15,
+          "sectionGrade": 1,
+          "historicalCitationCount": "Citations: 2"
+        }
+      ],
+      "sourceTitle": "The Effects of 528 Hz Sound Wave to Reduce Cell Death in Human Astrocyte Primary Cell Culture Treated with Ethanol",
+      "publicationStatus": "Publication identity pending",
+      "paperTrustAssessment": {
+        "score": null,
+        "scope": "Paper",
+        "status": "unassessed",
+        "randomizedControlledTrial": null,
+        "blinding": "not-confirmed",
+        "peerReviewed": false,
+        "basis": "Publication-specific design or publication status remains unconfirmed.",
+        "sources": [
+          "https://www.omicsonline.org/open-access/the-effects-of-528-hz-sound-wave-to-reduce-cell-death-in-human-astrocyteprimary-cell-culture-treated-with-ethanol-2155-6105-1000335.php?aid=91771"
+        ],
+        "reviewScope": "Existing publication-specific assessments and bibliographic indexing; no blanket full-text appraisal.",
+        "assessedAt": "2026-10-27"
+      },
+      "legacyArticleStars": null,
+      "legacyRatingBasis": "Unrated until publication and study design are checked.",
+      "sourceReferences": [
+        {
+          "ref": "NPL-106",
+          "recordId": "src-76124b78a2d9",
+          "sourceType": "Journal publication",
+          "title": "The Effects of 528 Hz Sound Wave to Reduce Cell Death in Human Astrocyte Primary Cell Culture Treated with Ethanol",
+          "authors": "Tohid Babayi; Gholam Hossein Riazi",
+          "year": 2017,
+          "journal": "Journal of Addiction Research &amp; Therapy",
+          "doi": "10.4172/2155-6105.1000335",
+          "pmid": null,
+          "pmcid": null,
+          "patentNumber": null,
+          "originalAssignee": null,
+          "originalCitation": "Babayi G, Riazi GH (2017). \"The Effects of 528 Hz Sound Wave to Reduce Cell Death in Human Astrocyte Primary Cell Culture Treated with Ethanol.\" Journal of Addiction Research & Therapy",
+          "originalSection": "528 Hz Sound Frequency and Oxytocin Modulation",
+          "metadataStatus": "metadata-matched",
+          "claimReview": "Not independently appraised",
+          "sourceURL": "https://www.notion.so/3807b9c99c5680599be7d8337c817b15",
+          "publicationURL": "https://www.omicsonline.org/open-access/the-effects-of-528-hz-sound-wave-to-reduce-cell-death-in-human-astrocyteprimary-cell-culture-treated-with-ethanol-2155-6105-1000335.php?aid=91771",
+          "metadataURL": "https://api.crossref.org/works?query.title=The+Effects+of+528+Hz+Sound+Wave+to+Reduce+Cell+Death+in+Human+Astrocyte+Primary+Cell+Culture+Treated+with+Ethanol&rows=3",
+          "corrections": [],
+          "topicId": null,
+          "role": "Related context in complete bibliography"
+        }
+      ],
+      "sourceCollection": "Hyperspectral Imaging · patent section 2.4",
+      "sourceVerification": "Bibliographic metadata matched; scientific claims await appraisal.",
+      "sourceType": "Journal publication",
+      "summary": "Cell-culture research examines viability and oxidative-stress measures after ethanol and 528 Hz sound exposure.",
+      "limitation": "Cultured-cell outcomes do not establish treatment efficacy for alcohol dependence or regeneration of the human brain.",
+      "design": "In-vitro astrocyte experiment",
+      "recordId": "src-76124b78a2d9",
+      "authors": "",
+      "quotes": [
+        [
+          {
+            "text": "“The current results show that in IC50 of ethanol, the frequency of 528 Hz increased cells viability about 20% and the level of ROS production has been reduced up to 100%.”",
+            "emphasis": false
+          }
+        ],
+        [
+          {
+            "text": "“In this research the complex effects of two agents such as ethanol along with 528 Hz sound wave was studied and results of human astrocyte cell culture exposed with ethanol and 528 Hz sound wave showed that the ethanol damages reduced by the sound wave and therefore it can be useful for alcohol addicted peoples.”",
+            "emphasis": false
+          }
+        ],
+        [
+          {
+            "text": "“The neural changes induced by alcohol consumption may be related to the disorder of signaling pathways such as protein expression and gene transcription at the cellular level. Therefore, the use of these sound waves can be useful to reduce the toxic effects of ethanol on astrocytes cells culture.”",
+            "emphasis": false
+          }
+        ]
+      ],
+      "citationCount": 2,
+      "sourcePages": [
+        16
+      ],
+      "pmid": null,
+      "aliases": [
+        "ii-src-76124b78a2d9"
+      ],
+      "conditions": [],
+      "agePopulation": {
+        "recordId": "src-76124b78a2d9",
+        "collections": [
+          "sound",
+          "general"
+        ],
+        "groups": [
+          "not-specified"
+        ],
+        "reportedAges": null,
+        "youthScope": null,
+        "sourceURL": null,
+        "basisType": "not-specified"
+      },
+      "ageGroups": [
+        "not-specified"
+      ]
+    },
+    {
+      "id": "src-aecb8b44badd",
+      "title": "Neural Coding of High-Frequency Tones",
+      "collections": [
+        "sound"
+      ],
+      "origin": "archive",
+      "urls": [
+        "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19760013713.pdf"
+      ],
+      "doi": null,
+      "journal": "NASA",
+      "year": null,
+      "kind": "Source record",
+      "originalNote": "“Central Nervous System, high frequencies, psychological effects”\n\n‘’the resulting estimated pitch function (where the minimal discharge interval is assumed to occur at 15khz) is in excellent agreement with that psychoacoustically generated function of reference frequency 528hz which may be expected to possess the least bias’’",
+      "sourceText": "“Central Nervous System, high frequencies, psychological effects”\n‘’the resulting estimated pitch function (where the minimal discharge interval is assumed to occur\nat 15khz) is in excellent agreement with that psychoacoustically generated function of reference\nfrequency 528hz which may be expected to possess the least bias’’\nNeural Coding of High-Frequency Tones\nNASA\nhttps://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19760013713.pdf\ncitations: 2",
+      "sourceDesign": null,
+      "historicalCitationCount": "citations: 2",
+      "sourceSection": "ii. 528hz modulates gene expression, increasing oxytocin, regenerating brain tissue and treating alcohol addicted cell damage.",
+      "sourceSectionPage": 15,
+      "provenance": [
+        {
+          "collection": "sound",
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "verification": "Imported source; article appraisal pending",
+      "stars": null,
+      "ratingBasis": "Publication-specific design or publication status remains unconfirmed.",
+      "designStars": null,
+      "sourceGrade": 1,
+      "targets": [],
+      "categories": [
+        "Brain & nervous system"
+      ],
+      "priority": 1,
+      "measurement": "Not independently appraised; topic tags describe the source text.",
+      "archiveEntries": [
+        {
+          "collection": "sound",
+          "pages": [
+            16
+          ],
+          "title": "Neural Coding of High-Frequency Tones",
+          "originalNote": "“Central Nervous System, high frequencies, psychological effects”\n\n‘’the resulting estimated pitch function (where the minimal discharge interval is assumed to occur at 15khz) is in excellent agreement with that psychoacoustically generated function of reference frequency 528hz which may be expected to possess the least bias’’",
+          "sourceText": "“Central Nervous System, high frequencies, psychological effects”\n‘’the resulting estimated pitch function (where the minimal discharge interval is assumed to occur\nat 15khz) is in excellent agreement with that psychoacoustically generated function of reference\nfrequency 528hz which may be expected to possess the least bias’’\nNeural Coding of High-Frequency Tones\nNASA\nhttps://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19760013713.pdf\ncitations: 2",
+          "urls": [
+            "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19760013713.pdf"
+          ],
+          "sourceDesign": null,
+          "designStars": null,
+          "section": "ii. 528hz modulates gene expression, increasing oxytocin, regenerating brain tissue and treating alcohol addicted cell damage.",
+          "sectionPage": 15,
+          "sectionGrade": 1,
+          "historicalCitationCount": "citations: 2"
+        }
+      ],
+      "sourceTitle": "Neural Coding of High-Frequency Tones",
+      "publicationStatus": "Publication identity pending",
+      "paperTrustAssessment": {
+        "score": null,
+        "scope": "Paper",
+        "status": "unassessed",
+        "randomizedControlledTrial": null,
+        "blinding": "not-confirmed",
+        "peerReviewed": false,
+        "basis": "Publication-specific design or publication status remains unconfirmed.",
+        "sources": [
+          "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19760013713.pdf"
+        ],
+        "reviewScope": "Existing publication-specific assessments and bibliographic indexing; no blanket full-text appraisal.",
+        "assessedAt": "2026-10-27"
+      },
+      "legacyArticleStars": null,
+      "legacyRatingBasis": "Unrated until publication and study design are checked.",
+      "summary": "This archival auditory-coding paper uses a 528 Hz reference in a pitch-comparison context.",
+      "limitation": "Retained as auditory-science background. It supplies no evidence of therapeutic stress reduction at 528 Hz.",
+      "design": "Auditory coding reference; not a stress-reduction trial",
+      "recordId": "src-aecb8b44badd",
+      "authors": "",
+      "quotes": [
+        [
+          {
+            "text": "“Central Nervous System, high frequencies, psychological effects”",
+            "emphasis": false
+          }
+        ],
+        [
+          {
+            "text": "‘’the resulting estimated pitch function (where the minimal discharge interval is assumed to occur at 15khz) is in excellent agreement with that psychoacoustically generated function of reference frequency 528hz which may be expected to possess the least bias’’",
+            "emphasis": false
+          }
+        ]
+      ],
+      "citationCount": 2,
+      "sourcePages": [
+        16
+      ],
+      "pmid": null,
+      "aliases": [
+        "ii-src-aecb8b44badd"
+      ],
+      "conditions": [],
+      "agePopulation": {
+        "recordId": "src-aecb8b44badd",
+        "collections": [
+          "sound"
+        ],
+        "groups": [
+          "not-specified"
+        ],
+        "reportedAges": null,
+        "youthScope": null,
+        "sourceURL": null,
+        "basisType": "not-specified"
+      },
+      "ageGroups": [
+        "not-specified"
+      ]
+    },
+    {
+      "id": "sound528-unhale2023",
+      "title": "Study On Impact of Sound Frequency on Human Well Being Using Randomized Block Design",
+      "authors": "Unhale SI, Khairnar SL, Joshi MA.",
+      "journal": "Journal of Advanced Zoology",
+      "year": 2023,
+      "doi": "10.53555/jaz.v44iS8.3467",
+      "pmid": null,
+      "urls": [
+        "https://doi.org/10.53555/jaz.v44iS8.3467",
+        "https://jazindia.com/index.php/jaz/article/download/3467/2917/5261"
+      ],
+      "collections": [
+        "sound"
+      ],
+      "origin": "update",
+      "categories": [
+        "Clinical & self-report",
+        "Heart rate & autonomic"
+      ],
+      "targets": [],
+      "kind": "Reported randomized block experiment; RCT eligibility unresolved",
+      "design": "Reported randomized block experiment; RCT eligibility unresolved",
+      "finding": "The report includes 57 participants aged 17–20 and exposures labelled 379, 430 and 528 Hz. Mean ratings for calmness, focus and stress relief were higher at 430 Hz than at 528 Hz. A pooled before-and-after heart-rate reduction from 80.56 to 79.25 bpm does not separate the frequencies.",
+      "summary": "The report includes 57 participants aged 17–20 and exposures labelled 379, 430 and 528 Hz. Mean ratings for calmness, focus and stress relief were higher at 430 Hz than at 528 Hz. A pooled before-and-after heart-rate reduction from 80.56 to 79.25 bpm does not separate the frequencies.",
+      "limitation": "The allocation and repeated-exposure structure are unclear; group sizes, sequence concealment and frequency-specific heart-rate comparisons are not adequately reported. A pooled change cannot identify the effect of 528 Hz. Randomized block design is a randomization method, but the reporting is insufficient to confirm a qualifying controlled trial here.",
+      "quotes": [],
+      "archiveEntries": [],
+      "priority": 1,
+      "stars": 1,
+      "ratingBasis": "The methods state random assignment within eight blocks, while also describing three exposures per participant. Retain the author-reported design and mark RCT eligibility unresolved rather than infer an independently verified RCT.",
+      "paperTrustAssessment": {
+        "score": 1,
+        "scope": "Paper",
+        "status": "assessed",
+        "randomizedControlledTrial": null,
+        "blinding": "not-confirmed",
+        "peerReviewed": true,
+        "basis": "The methods state random assignment within eight blocks, while also describing three exposures per participant. Retain the author-reported design and mark RCT eligibility unresolved rather than infer an independently verified RCT.",
+        "sources": [
+          "https://doi.org/10.53555/jaz.v44iS8.3467",
+          "https://jazindia.com/index.php/jaz/article/download/3467/2917/5261"
+        ],
+        "reviewScope": "Publication-specific methods and results review; separate from a formal risk-of-bias instrument.",
+        "assessedAt": "2026-11-25"
+      },
+      "studyDesignAssessment": {
+        "basis": "The methods state random assignment within eight blocks, while also describing three exposures per participant. Retain the author-reported design and mark RCT eligibility unresolved rather than infer an independently verified RCT.",
+        "sources": [
+          "https://doi.org/10.53555/jaz.v44iS8.3467",
+          "https://jazindia.com/index.php/jaz/article/download/3467/2917/5261"
+        ],
+        "reviewedAt": "2026-11-25"
+      },
+      "jadad": {
+        "status": "unassessed",
+        "score": null
+      },
+      "citationCount": null,
+      "evidence": {
+        "trialId": "10.53555/jaz.v44iS8.3467",
+        "researchRole": "528 Hz intervention",
+        "sampleSize": 57
+      },
+      "sourceType": "Journal publication",
+      "sourceVerification": "Full text reviewed",
+      "conditions": [
+        "stress"
+      ],
+      "recordId": "sound528-unhale2023",
+      "sourcePages": [],
+      "aliases": [
+        "ii-sound528-unhale2023"
+      ],
+      "agePopulation": {
+        "recordId": "sound528-unhale2023",
+        "collections": [
+          "sound"
+        ],
+        "groups": [
+          "adolescents",
+          "youth",
+          "adults"
+        ],
+        "reportedAges": "17–20 years",
+        "youthScope": "focus",
+        "sourceURL": "https://doi.org/10.53555/jaz.v44iS8.3467",
+        "basisType": "25 November 2026 publication review; title-only age class for methods-pending IEEE record"
+      },
+      "ageGroups": [
+        "adolescents",
+        "youth",
+        "adults"
+      ]
+    },
+    {
+      "id": "sound528-pomazan2023",
+      "title": "Instruments for sound therapy vs. music therapy for teenager's emotional development",
+      "authors": "Pomazan VM.",
+      "journal": "Proceedings of ICSIE 2023 · ACM",
+      "year": 2023,
+      "doi": "10.1145/3634848.3634863",
+      "pmid": null,
+      "urls": [
+        "https://doi.org/10.1145/3634848.3634863",
+        "https://www.researchgate.net/publication/377686510_Instruments_for_sound_therapy_vs_music_therapy_for_teenager%27s_emotional_development"
+      ],
+      "collections": [
+        "sound"
+      ],
+      "origin": "update",
+      "categories": [
+        "Clinical & self-report"
+      ],
+      "targets": [],
+      "kind": "Author-reported randomized controlled conference study; 28 adolescents",
+      "design": "Author-reported randomized controlled conference study; 28 adolescents",
+      "finding": "The paper describes randomized groups receiving a sound device, active music therapy or control. It reports improvements in emotional self-ratings, without a significant difference between the two therapy groups.",
+      "summary": "The paper describes randomized groups receiving a sound device, active music therapy or control. It reports improvements in emotional self-ratings, without a significant difference between the two therapy groups.",
+      "limitation": "Only eight participants received the sound device. The described frequencies are 240–500 Hz with a 410–450 Hz base; 528 Hz appears in the conceptual Solfeggio mapping, rather than as a verified delivered tone. This is related frequency-family context with uncertain transfer to 528 Hz listening.",
+      "quotes": [],
+      "archiveEntries": [],
+      "priority": 1,
+      "stars": 2,
+      "ratingBasis": "The full conference paper reports random distribution of 28 participants (8/10/10) but gives no sequence or concealment method. It is retained as an author-reported RCT, with masking unconfirmed, and separated from the four trials explicitly including 528 Hz.",
+      "paperTrustAssessment": {
+        "score": 2,
+        "scope": "Paper",
+        "status": "assessed",
+        "randomizedControlledTrial": true,
+        "blinding": "not-confirmed",
+        "peerReviewed": true,
+        "basis": "The full conference paper reports random distribution of 28 participants (8/10/10) but gives no sequence or concealment method. It is retained as an author-reported RCT, with masking unconfirmed, and separated from the four trials explicitly including 528 Hz.",
+        "sources": [
+          "https://doi.org/10.1145/3634848.3634863",
+          "https://www.researchgate.net/publication/377686510_Instruments_for_sound_therapy_vs_music_therapy_for_teenager%27s_emotional_development"
+        ],
+        "reviewScope": "Publication-specific methods and results review; separate from a formal risk-of-bias instrument.",
+        "assessedAt": "2026-11-25"
+      },
+      "studyDesignAssessment": {
+        "basis": "The full conference paper reports random distribution of 28 participants (8/10/10) but gives no sequence or concealment method. It is retained as an author-reported RCT, with masking unconfirmed, and separated from the four trials explicitly including 528 Hz.",
+        "sources": [
+          "https://doi.org/10.1145/3634848.3634863",
+          "https://www.researchgate.net/publication/377686510_Instruments_for_sound_therapy_vs_music_therapy_for_teenager%27s_emotional_development"
+        ],
+        "reviewedAt": "2026-11-25"
+      },
+      "jadad": {
+        "status": "unassessed",
+        "score": null
+      },
+      "citationCount": null,
+      "evidence": {
+        "trialId": "10.1145/3634848.3634863",
+        "researchRole": "Related frequency-family context",
+        "sampleSize": 28
+      },
+      "sourceType": "Conference paper",
+      "sourceVerification": "Full text reviewed",
+      "conditions": [],
+      "recordId": "sound528-pomazan2023",
+      "sourcePages": [],
+      "aliases": [
+        "ii-sound528-pomazan2023"
+      ],
+      "agePopulation": {
+        "recordId": "sound528-pomazan2023",
+        "collections": [
+          "sound"
+        ],
+        "groups": [
+          "adolescents",
+          "youth"
+        ],
+        "reportedAges": "15–16 years; includes ages below the 16–24 youth focus",
+        "youthScope": "included",
+        "sourceURL": "https://doi.org/10.1145/3634848.3634863",
+        "basisType": "25 November 2026 publication review; title-only age class for methods-pending IEEE record"
+      },
+      "ageGroups": [
+        "adolescents",
+        "youth"
+      ]
+    },
+    {
+      "id": "sound528-khalisha2026",
+      "title": "Real-Time Analysis of Therapeutic Board Game and Sound Therapy Effects on Adolescent Mental Health Using Facial Emotion and Stress Detection",
+      "authors": "Khalisha S, Alfarezy K, Villanda TM, Herlambang AF, Rahaman MS, Fikry M.",
+      "journal": "IEEE International Conference on Activity and Behavior Computing",
+      "year": 2026,
+      "doi": "10.1109/ABC68169.2026.11567273",
+      "pmid": null,
+      "urls": [
+        "https://doi.org/10.1109/ABC68169.2026.11567273",
+        "https://ieeexplore.ieee.org/abstract/document/11567273"
+      ],
+      "collections": [
+        "sound"
+      ],
+      "origin": "update",
+      "categories": [
+        "Clinical & self-report"
+      ],
+      "targets": [],
+      "kind": "Three-group intervention study; allocation not verified",
+      "design": "Three-group intervention study; allocation not verified",
+      "finding": "Three groups received board game only, sound therapy only, or both. The IEEE abstract reports average HSCL-25 improvements of 22.3%, 26.6% and 24.5%, respectively. The supplied Google Scholar Labs screenshot describes binaural beats centered at 528 and 639 Hz; those acoustic details remain summary-derived. Facial-emotion and stress detection supplemented the questionnaire.",
+      "summary": "Three groups received board game only, sound therapy only, or both. The IEEE abstract reports average HSCL-25 improvements of 22.3%, 26.6% and 24.5%, respectively. The supplied Google Scholar Labs screenshot describes binaural beats centered at 528 and 639 Hz; those acoustic details remain summary-derived. Facial-emotion and stress detection supplemented the questionnaire.",
+      "limitation": "The publisher abstract verifies the groups and reported percentages. Participant sample size, allocation, exposure duration, absolute HSCL-25 scores and statistical significance are not established from the accessible abstract. The full paper has not been accessed for this update. The screenshot-derived frequencies remain provisional; the beat difference is unspecified. These results do not isolate a 528 Hz effect or establish superiority between groups.",
+      "quotes": [],
+      "archiveEntries": [],
+      "priority": 1,
+      "stars": null,
+      "ratingBasis": "IEEE publisher abstract reviewed on 5 December 2026; acoustic details provisionally transcribed from Ben’s Google Scholar Labs screenshot. RCT eligibility unresolved.",
+      "paperTrustAssessment": {
+        "score": null,
+        "scope": "Paper",
+        "status": "unassessed",
+        "randomizedControlledTrial": null,
+        "blinding": "not-confirmed",
+        "peerReviewed": false,
+        "basis": "IEEE publisher abstract reviewed on 5 December 2026; acoustic details provisionally transcribed from Ben’s Google Scholar Labs screenshot. RCT eligibility unresolved.",
+        "sources": [
+          "https://doi.org/10.1109/ABC68169.2026.11567273",
+          "https://ieeexplore.ieee.org/abstract/document/11567273"
+        ],
+        "reviewScope": "Publication-specific methods and results review; separate from a formal risk-of-bias instrument.",
+        "assessedAt": "2026-12-05"
+      },
+      "studyDesignAssessment": {
+        "basis": "IEEE publisher abstract reviewed on 5 December 2026; acoustic details provisionally transcribed from Ben’s Google Scholar Labs screenshot. RCT eligibility unresolved.",
+        "sources": [
+          "https://doi.org/10.1109/ABC68169.2026.11567273",
+          "https://ieeexplore.ieee.org/abstract/document/11567273"
+        ],
+        "reviewedAt": "2026-12-05"
+      },
+      "jadad": {
+        "status": "unassessed",
+        "score": null
+      },
+      "citationCount": null,
+      "evidence": {
+        "trialId": "10.1109/ABC68169.2026.11567273",
+        "researchRole": "528/639 Hz sound and adolescent mental health; acoustic details provisional",
+        "sampleSize": null
+      },
+      "sourceType": "Conference paper",
+      "sourceVerification": "Publisher abstract reviewed; acoustic details from supplied Google Scholar Labs screenshot; full text not accessed",
+      "conditions": [],
+      "recordId": "sound528-khalisha2026",
+      "sourcePages": [],
+      "aliases": [
+        "ii-sound528-khalisha2026"
+      ],
+      "agePopulation": {
+        "recordId": "sound528-khalisha2026",
+        "collections": [
+          "sound"
+        ],
+        "groups": [
+          "adolescents",
+          "youth"
+        ],
+        "reportedAges": "Adolescents in title; exact ages unavailable",
+        "youthScope": "included",
+        "sourceURL": "https://doi.org/10.1109/ABC68169.2026.11567273",
+        "basisType": "25 November 2026 publication review; title-only age class for methods-pending IEEE record"
+      },
+      "ageGroups": [
+        "adolescents",
+        "youth"
+      ],
+      "sourceProvenance": {
+        "reviewedAt": "2026-12-05",
+        "results": {
+          "level": "publisher-abstract",
+          "url": "https://ieeexplore.ieee.org/abstract/document/11567273",
+          "groups": [
+            {
+              "name": "Board game only",
+              "reportedImprovementPercent": 22.3
+            },
+            {
+              "name": "Sound therapy only",
+              "reportedImprovementPercent": 26.6
+            },
+            {
+              "name": "Combined",
+              "reportedImprovementPercent": 24.5
+            }
+          ]
+        },
+        "acoustics": {
+          "level": "user-supplied-secondary-summary",
+          "source": "Google Scholar Labs screenshot, 5 December 2026, 09:14",
+          "description": "Binaural beats centered at 528 and 639 Hz",
+          "provisional": true
+        },
+        "fullTextAccessed": false,
+        "participantCount": null,
+        "absoluteScores": null,
+        "statisticalSignificance": null
+      }
+    },
+    {
+      "id": "sound528-feneberg2020",
+      "title": "Efficacy, Treatment Characteristics, and Biopsychological Mechanisms of Music-Listening Interventions in Reducing Pain (MINTREP): Study Protocol of a Three-Armed Pilot Randomized Controlled Trial",
+      "authors": "Feneberg AC, Kappert MB, Maidhof RM, Doering BK, Olbrich D, Nater UM.",
+      "journal": "Frontiers in Psychiatry",
+      "year": 2020,
+      "doi": "10.3389/fpsyt.2020.518316",
+      "pmid": null,
+      "urls": [
+        "https://doi.org/10.3389/fpsyt.2020.518316"
+      ],
+      "collections": [
+        "sound"
+      ],
+      "origin": "update",
+      "categories": [
+        "Clinical & self-report"
+      ],
+      "targets": [],
+      "kind": "Randomized controlled trial protocol; no outcome results in this publication",
+      "design": "Randomized controlled trial protocol; no outcome results in this publication",
+      "finding": "This protocol plans 90 participants and ten listening sessions comparing frequency-filtered, unmodified and self-selected music. It cites the earlier 444 Hz-tuned piano study and offers useful methods for examining music, stress and pain.",
+      "summary": "This protocol plans 90 participants and ten listening sessions comparing frequency-filtered, unmodified and self-selected music. It cites the earlier 444 Hz-tuned piano study and offers useful methods for examining music, stress and pain.",
+      "limitation": "The proposed filtering spans 50–4,000 Hz. This publication supplies no completed outcome evidence and does not specify a 528 Hz treatment arm. Its planned randomization cannot be counted as a completed 528 Hz RCT.",
+      "quotes": [],
+      "archiveEntries": [],
+      "priority": 1,
+      "stars": 1,
+      "ratingBasis": "Publisher identifies this as a study protocol. Planned masking and allocation are clearly described; the protocol is excluded from completed-trial counts.",
+      "paperTrustAssessment": {
+        "score": 1,
+        "scope": "Paper",
+        "status": "assessed",
+        "randomizedControlledTrial": false,
+        "blinding": "not-confirmed",
+        "peerReviewed": true,
+        "basis": "Publisher identifies this as a study protocol. Planned masking and allocation are clearly described; the protocol is excluded from completed-trial counts.",
+        "sources": [
+          "https://doi.org/10.3389/fpsyt.2020.518316"
+        ],
+        "reviewScope": "Publication-specific methods and results review; separate from a formal risk-of-bias instrument.",
+        "assessedAt": "2026-11-25"
+      },
+      "studyDesignAssessment": {
+        "basis": "Publisher identifies this as a study protocol. Planned masking and allocation are clearly described; the protocol is excluded from completed-trial counts.",
+        "sources": [
+          "https://doi.org/10.3389/fpsyt.2020.518316"
+        ],
+        "reviewedAt": "2026-11-25"
+      },
+      "jadad": {
+        "status": "unassessed",
+        "score": null
+      },
+      "citationCount": null,
+      "evidence": {
+        "trialId": "10.3389/fpsyt.2020.518316",
+        "researchRole": "Methods and protocol context",
+        "sampleSize": null
+      },
+      "sourceType": "Study protocol",
+      "sourceVerification": "Full text reviewed",
+      "conditions": [],
+      "recordId": "sound528-feneberg2020",
+      "sourcePages": [],
+      "aliases": [
+        "ii-sound528-feneberg2020"
+      ],
+      "agePopulation": {
+        "recordId": "sound528-feneberg2020",
+        "collections": [
+          "sound"
+        ],
+        "groups": [
+          "not-specified"
+        ],
+        "reportedAges": null,
+        "youthScope": null,
+        "sourceURL": "https://doi.org/10.3389/fpsyt.2020.518316",
+        "basisType": "25 November 2026 publication review; title-only age class for methods-pending IEEE record"
+      },
+      "ageGroups": [
+        "not-specified"
+      ]
+    }
+  ],
+  "ages": [
+    {
+      "recordId": "sound528-bozok2026",
+      "collections": [
+        "sound"
+      ],
+      "groups": [
+        "youth",
+        "adults"
+      ],
+      "reportedAges": "18–25 years",
+      "youthScope": "included",
+      "sourceURL": "https://doi.org/10.1002/brb3.71452",
+      "basisType": "25 November 2026 publication review; title-only age class for methods-pending IEEE record"
+    },
+    {
+      "recordId": "sound528-ravikumar2026",
+      "collections": [
+        "sound"
+      ],
+      "groups": [
+        "youth",
+        "adults",
+        "older-adults"
+      ],
+      "reportedAges": "Eligibility: 21–65 years",
+      "youthScope": "included",
+      "sourceURL": "https://doi.org/10.7759/cureus.115693",
+      "basisType": "25 November 2026 publication review; title-only age class for methods-pending IEEE record"
+    },
+    {
+      "recordId": "sound528-unhale2023",
+      "collections": [
+        "sound"
+      ],
+      "groups": [
+        "adolescents",
+        "youth",
+        "adults"
+      ],
+      "reportedAges": "17–20 years",
+      "youthScope": "focus",
+      "sourceURL": "https://doi.org/10.53555/jaz.v44iS8.3467",
+      "basisType": "25 November 2026 publication review; title-only age class for methods-pending IEEE record"
+    },
+    {
+      "recordId": "sound528-pomazan2023",
+      "collections": [
+        "sound"
+      ],
+      "groups": [
+        "adolescents",
+        "youth"
+      ],
+      "reportedAges": "15–16 years; includes ages below the 16–24 youth focus",
+      "youthScope": "included",
+      "sourceURL": "https://doi.org/10.1145/3634848.3634863",
+      "basisType": "25 November 2026 publication review; title-only age class for methods-pending IEEE record"
+    },
+    {
+      "recordId": "sound528-heti2024",
+      "collections": [
+        "sound"
+      ],
+      "groups": [
+        "not-specified"
+      ],
+      "reportedAges": null,
+      "youthScope": null,
+      "sourceURL": "https://doi.org/10.69980/redvet.v25i1S.787",
+      "basisType": "25 November 2026 publication review; title-only age class for methods-pending IEEE record"
+    },
+    {
+      "recordId": "sound528-khalisha2026",
+      "collections": [
+        "sound"
+      ],
+      "groups": [
+        "adolescents",
+        "youth"
+      ],
+      "reportedAges": "Adolescents in title; exact ages unavailable",
+      "youthScope": "included",
+      "sourceURL": "https://doi.org/10.1109/ABC68169.2026.11567273",
+      "basisType": "25 November 2026 publication review; title-only age class for methods-pending IEEE record"
+    },
+    {
+      "recordId": "sound528-feneberg2020",
+      "collections": [
+        "sound"
+      ],
+      "groups": [
+        "not-specified"
+      ],
+      "reportedAges": null,
+      "youthScope": null,
+      "sourceURL": "https://doi.org/10.3389/fpsyt.2020.518316",
+      "basisType": "25 November 2026 publication review; title-only age class for methods-pending IEEE record"
+    }
+  ],
+  "communities": [
+    {
+      "recordId": "sound528-bozok2026",
+      "matches": []
+    },
+    {
+      "recordId": "sound528-ravikumar2026",
+      "matches": []
+    },
+    {
+      "recordId": "sound528-unhale2023",
+      "matches": []
+    },
+    {
+      "recordId": "sound528-pomazan2023",
+      "matches": []
+    },
+    {
+      "recordId": "sound528-heti2024",
+      "matches": []
+    },
+    {
+      "recordId": "sound528-khalisha2026",
+      "matches": []
+    },
+    {
+      "recordId": "sound528-feneberg2020",
+      "matches": []
+    }
+  ]
+}

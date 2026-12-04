@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "universal-learning-library/v1",
+  "modules": [
+    {
+      "id": "001",
+      "slug": "528-hz",
+      "title": "528 Hz",
+      "subtitle": "Sound & human biology.",
+      "publications": 12,
+      "url": "/informatics/research/learning/528-hz/",
+      "status": "available"
+    }
+  ],
+  "planned": [
+    {
+      "id": "002",
+      "title": "7.83 Hz / high theta / low alpha",
+      "scope": "One unified module spanning acoustic entrainment and electromagnetic stimulation, including TMS."
+    },
+    {
+      "id": "003",
+      "title": "EMDR"
+    },
+    {
+      "id": "004",
+      "title": "Subaudible mantra"
+    }
+  ]
+}
