@@ -26,8 +26,7 @@ assert round((73.58-37.57)/37.57*100,1)==95.8
 assert round(444*2**(3/12),2)==528.01
 b=next(s for s in m['studies'] if s['id']=='sound528-bozok2026')
 assert 'not significant' in b['metrics'][2]['test'].lower()
-assert len(m['physicalAcoustics']['sources'])==5
-assert 'No controlled comparison' in m['physicalAcoustics']['comparisonFinding']
+assert 'physicalAcoustics' not in m
 lib=json.loads((D/'learning/index.json').read_text())
 assert len(lib['modules'])==1 and lib['planned'][0]['id']=='002'
 assert 'TMS' in lib['planned'][0]['scope'] and 'acoustic' in lib['planned'][0]['scope']
@@ -41,4 +40,4 @@ for rel in ['index.html','528-hz/index.html']:
  assert 'data-reading-background="white"' in text
  assert len(re.findall('rel="canonical"',text))==1
  assert not re.search(r'\b(?:should|could|would|shouldn.t|couldn.t|wouldn.t)\b',text,re.I)
-print(json.dumps({'passed':True,'publications':12,'physicalAcousticsSources':5,'quantitativeRows':len(rows),'provenanceBoundaries':True,'brandMatchesExisting':True,'onlyModule001Built':True}))
+print(json.dumps({'passed':True,'publications':12,'quantitativeRows':len(rows),'provenanceBoundaries':True,'brandMatchesExisting':True,'onlyModule001Built':True}))

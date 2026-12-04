@@ -1,6 +1,6 @@
 # Universal Learning · module 001
 
-Adds `/informatics/research/learning/` and `/informatics/research/learning/528-hz/` using the existing twelve-publication register. The module includes percentage and absolute-value charts, comparison controls, an equal-temperament tuning explorer, a biological topic filter, and clearly labelled physical-acoustics references.
+Adds `/informatics/research/learning/` and `/informatics/research/learning/528-hz/` using the existing twelve-publication register. The module includes percentage and absolute-value charts, comparison controls, an equal-temperament tuning explorer, a biological topic filter.
 
 The board-game entry retains the three IEEE abstract results and separately identifies the supplied Scholar Labs acoustic summary. Full-text access, human sample size, allocation and exact significance remain unverified.
 

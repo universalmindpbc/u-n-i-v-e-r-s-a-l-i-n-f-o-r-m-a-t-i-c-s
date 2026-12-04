@@ -15,7 +15,7 @@
     },
     {
       "path": "Informatics/library-data/learning/528-hz.json",
-      "sha256": "bb88fdab5fe7dc25fc6a8584e18c1bac72ac08d1218cb7fdba9d6e945dd2652d"
+      "sha256": "93033584762180c95e979c58bda5730bbd4cd4db841e6bec759f9e3160091c1f"
     },
     {
       "path": "Informatics/library-data/learning/index.json",
@@ -47,7 +47,7 @@
     },
     {
       "path": "Informatics/research/learning/528-hz/index.html",
-      "sha256": "cc3079e14cdc59ecf91d7228b2691df1a24e62061ff9e00b05194a9d1a57fc14"
+      "sha256": "173a02f8819fb86ea12c6ae51f8ea0dc8e57af3ba452c1a7f60416be520f4094"
     },
     {
       "path": "Informatics/research/learning/index.html",
@@ -55,7 +55,7 @@
     },
     {
       "path": "Informatics/research/learning/learning.css",
-      "sha256": "c1a598d8196021130b71b7ff4ec5873fdd13e69481fbc3f68cc053a527f5a8ac"
+      "sha256": "c79d8d09fc1243049541d103e6bac60492958081789f5b01ea3e10df6e7e648c"
     },
     {
       "path": "Informatics/research/learning/learning.js",
@@ -67,11 +67,11 @@
     },
     {
       "path": "tools/build-learning.py",
-      "sha256": "3f46a8497a94547efcbe405a9ff929e1e49f85e46e61eb09154847a856434618"
+      "sha256": "30be0ea9981c9c7836c335a6a0de6cc7b2e04126745f25c838d45f886c2c78d7"
     },
     {
       "path": "tools/check-learning.py",
-      "sha256": "88681b11f5fcbb2ccefd55cb27e6bad58db3ed19d4a7d5f343906ad1ecbdd60d"
+      "sha256": "d8f764550a378246ec5af5b5b6e2c8a133e8e79c5c0b1bd1aeb72f1a7c612e1f"
     }
   ]
 }
