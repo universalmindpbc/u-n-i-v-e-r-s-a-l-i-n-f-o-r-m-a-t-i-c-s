@@ -3,7 +3,7 @@
   "integratedRepository": "universalmindpbc/universal-mind-website",
   "integratedBaseCommit": "55cea3a8a8759baec05bb69a72be013f9f42188e",
   "deploymentSource": "Integrated Universal Mind repository; existing Panthur staging workflow.",
-  "scope": "Module 001, library, required current publication register and research-view source. Context files are synchronised from the integrated deployment source; no hosting migration.",
+  "scope": "Module 001, library, required current publication register and research-view source. Context files are synchronised from the integrated deployment source; no hosting migration. Includes isochronic delivery correction and the attributed CymaScope microscopic-droplet film.",
   "files": [
     {
       "path": "Informatics/library-data/528hz-research-register.json",
@@ -15,7 +15,7 @@
     },
     {
       "path": "Informatics/library-data/learning/528-hz.json",
-      "sha256": "93033584762180c95e979c58bda5730bbd4cd4db841e6bec759f9e3160091c1f"
+      "sha256": "c534233cc00066b608af248776720db2b3370f86bd30bad58ab8e96740677ac4"
     },
     {
       "path": "Informatics/library-data/learning/index.json",
@@ -47,19 +47,19 @@
     },
     {
       "path": "Informatics/research/learning/528-hz/index.html",
-      "sha256": "173a02f8819fb86ea12c6ae51f8ea0dc8e57af3ba452c1a7f60416be520f4094"
+      "sha256": "2950590b570f9fc5a30b954ac2281a8dbdd423242b248de3b0e0cec3f5bf2302"
     },
     {
       "path": "Informatics/research/learning/index.html",
-      "sha256": "04787a81b55f6a0d9ed77e36bf3a31ff22c3c8e8ee3140163485ec5a859d3847"
+      "sha256": "4bba32ff8b742c191c8958e9328cade34910f3c479c963b59b4e89b9f0d29e77"
     },
     {
       "path": "Informatics/research/learning/learning.css",
-      "sha256": "c79d8d09fc1243049541d103e6bac60492958081789f5b01ea3e10df6e7e648c"
+      "sha256": "abf12c695ab959f9e4e3ab051ff65b34bfa4be4f67544490fd19ec6de8c06e8e"
     },
     {
       "path": "Informatics/research/learning/learning.js",
-      "sha256": "2d583eaba4f70387fa0d820e77e5284a6994c57065239a1676b1e0dfd34e463e"
+      "sha256": "23dfa140e665c110a84032a00601db4ac37032f92c219f7ca32a84df8f39e8ad"
     },
     {
       "path": "cloudflare/informatics-sound528-knowledge.js",
@@ -67,11 +67,12 @@
     },
     {
       "path": "tools/build-learning.py",
-      "sha256": "30be0ea9981c9c7836c335a6a0de6cc7b2e04126745f25c838d45f886c2c78d7"
+      "sha256": "a6149addbd95723c2b5c625ad57b93af189b95b5915b2ee697ace63cf2d38e05"
     },
     {
       "path": "tools/check-learning.py",
-      "sha256": "d8f764550a378246ec5af5b5b6e2c8a133e8e79c5c0b1bd1aeb72f1a7c612e1f"
+      "sha256": "374eb11fa032260bd5b384fe7078ef6b6ceda3f95e2f1d18cadb7ef346493b29"
     }
-  ]
+  ],
+  "reviewedAt": "2026-12-05"
 }

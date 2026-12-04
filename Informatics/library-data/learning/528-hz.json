@@ -596,5 +596,22 @@
         "note": "Planned design, not a result. No improvement percentage applies."
       }
     }
-  ]
+  ],
+  "microdroplets": {
+    "title": "Sound shapes microscopic droplets.",
+    "observation": "Acoustic excitation creates evolving rings, radial patterns and lobed geometries within microscopic water droplets.",
+    "hypothesis": "Sound may organise biological fluids and membrane dynamics at cellular dimensions. These droplets provide a visible physical model for investigating that connection.",
+    "scale": "50–100 µm",
+    "scaleAttribution": "Droplet range reported by CymaScope; individual diameters are not calibrated in this recording.",
+    "method": "Water droplets on a Teflon-coated microscope slide, excited by a piezoelectric transducer and viewed through a Nikon Eclipse 50i microscope.",
+    "stimulus": "Cyma Technologies AMI 1000 · sound code 133. The source does not specify its frequency spectrum.",
+    "evidenceType": "Microscopy demonstration · separate from the twelve research publications",
+    "credit": "CymaScope · John Stuart Reid",
+    "sourceURL": "https://cymascope.com/micro-cymatics/",
+    "originalVideoURL": "https://www.youtube.com/watch?v=Z0St42jfgMU",
+    "streamId": "860593ea633f94341a2da5e39b8835ce",
+    "streamBase": "https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/860593ea633f94341a2da5e39b8835ce",
+    "durationSeconds": 34.96,
+    "presentation": "Original full field and original sequence, silent loop. Branding is outside the experimental image. No 528 Hz-specific stimulus is claimed."
+  }
 }

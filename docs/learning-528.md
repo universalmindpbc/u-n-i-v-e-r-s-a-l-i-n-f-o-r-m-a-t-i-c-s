@@ -9,3 +9,5 @@ Run `python3 tools/build-learning.py` and `python3 tools/check-learning.py` from
 `learning-528-source-sync.json` records exact source parity with the integrated deployment checkout. The integrated Universal Mind repository remains the deployment source. The existing Panthur staging site is the proofing environment; production requires Ben’s explicit approval.
 
 Only module 001 is implemented. The future 002 scope combines 7.83 Hz, high theta and low alpha, including acoustic entrainment and TMS. EMDR and subaudible mantra remain planning entries.
+
+The delivery section identifies Universal Mind’s isochronic tones and distinguishes carrier pitch from pulse rate. A separate microscopy presentation uses the original CymaScope droplet recording on the existing Cloudflare Stream service. It retains attribution, reported 50–100 µm dimensions and AMI1000 code133 provenance, with biological extrapolation identified as a hypothesis. It adds no publication to the twelve-study set.

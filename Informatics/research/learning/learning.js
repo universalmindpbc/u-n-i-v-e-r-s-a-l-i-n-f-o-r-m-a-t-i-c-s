@@ -39,3 +39,37 @@
   document.querySelectorAll('[data-system-filter]').forEach(button=>button.addEventListener('click',()=>filterSystem(button.getAttribute('aria-pressed')==='true'?'':button.dataset.systemFilter)));
   document.getElementById('show-all').addEventListener('click',()=>filterSystem(''));
 })();
+
+// Keep the microscopy film silent, user-pausable and inactive outside the viewport.
+(() => {
+  const frame=document.getElementById('micro-player'),button=document.getElementById('micro-toggle');
+  if(!frame||!button||typeof window.Stream!=='function')return;
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+  let player,visible=false,userWantsPlay=!reduced.matches;
+  const paint=playing=>{
+    button.querySelector('span').textContent=playing?'Pause film':'Play film';
+    button.querySelector('.micro-play-icon').toggleAttribute('hidden',playing);
+    button.querySelector('.micro-pause-icon').toggleAttribute('hidden',!playing);
+  };
+  const sync=()=>{
+    if(!player)return;
+    if(visible&&!document.hidden&&userWantsPlay){player.muted=true;player.play().catch(()=>{userWantsPlay=false;paint(false);});}
+    else{player.pause();paint(false);}
+  };
+  const init=()=>{
+    if(player)return;
+    frame.src=frame.dataset.src;
+    player=window.Stream(frame);player.muted=true;player.loop=true;player.controls=false;
+    player.addEventListener('canplay',()=>{frame.parentElement.dataset.ready='true';sync();});
+    player.addEventListener('playing',()=>{frame.parentElement.dataset.ready='true';paint(true);});
+    player.addEventListener('pause',()=>paint(false));
+    player.addEventListener('error',()=>{frame.parentElement.dataset.ready='false';paint(false);});
+    button.hidden=false;
+  };
+  button.addEventListener('click',()=>{userWantsPlay=!userWantsPlay;sync();});
+  const observer=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting&&entries[0].intersectionRatio>=.15;frame.parentElement.dataset.inView=String(visible);if(visible)init();sync();},{threshold:.15});
+  observer.observe(frame.parentElement);
+  document.addEventListener('visibilitychange',sync);
+  reduced.addEventListener('change',()=>{userWantsPlay=!reduced.matches;sync();});
+  addEventListener('pagehide',()=>{player?.pause();observer.disconnect();});
+})();
