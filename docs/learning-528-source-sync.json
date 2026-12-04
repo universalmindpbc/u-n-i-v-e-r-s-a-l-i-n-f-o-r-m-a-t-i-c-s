@@ -3,7 +3,7 @@
   "integratedRepository": "universalmindpbc/universal-mind-website",
   "integratedBaseCommit": "55cea3a8a8759baec05bb69a72be013f9f42188e",
   "deploymentSource": "Integrated Universal Mind repository; existing Panthur staging workflow.",
-  "scope": "Learning 001 source, fullscreen routing and original soundtrack controls. Integrated Panthur deployment retains the surrounding site shell.",
+  "scope": "Learning 001 source, persistent fullscreen routing and original soundtrack with one icon-only sound toggle.",
   "files": [
     {
       "path": "Informatics/library-data/528hz-research-register.json",
@@ -15,7 +15,7 @@
     },
     {
       "path": "Informatics/library-data/learning/528-hz.json",
-      "sha256": "5f056f83cc96ee75cef284d8498c106ecb5a8d80db698d38e2565025ab47d21d"
+      "sha256": "990f70ece3a0b84a28c2ed9319927dee0bf706dd301a7c1f03cf08229d38531f"
     },
     {
       "path": "Informatics/library-data/learning/index.json",
@@ -47,7 +47,7 @@
     },
     {
       "path": "Informatics/research/learning/528-hz/index.html",
-      "sha256": "4401937f2b2209b8095221d73780f32ab00b9364d86ae5fcb9987fb5634e7403"
+      "sha256": "9865e7d475198c14359dac1ffc7b0fd1a3b050b3988f26fe1d57873bbd024f3d"
     },
     {
       "path": "Informatics/research/learning/index.html",
@@ -55,11 +55,11 @@
     },
     {
       "path": "Informatics/research/learning/learning.css",
-      "sha256": "cd00b7055db5841412f0c3549f1eb4ccb828eeadbfdb4a0c85e6fee6e8523b84"
+      "sha256": "96da0f6003297a887cc65cc1fc675af73001d8a891f0c290e3ab6b5c06fd4d6d"
     },
     {
       "path": "Informatics/research/learning/learning.js",
-      "sha256": "8ac9b4931675b4da376af61782c5703fe7d378525f9c1a457a1fc6f9d5eb917c"
+      "sha256": "80182914c0b2f00584dde1be2191ed9139fef87f7876516bb9f08d4971411b39"
     },
     {
       "path": "cloudflare/informatics-sound528-knowledge.js",
@@ -67,7 +67,7 @@
     },
     {
       "path": "tools/build-learning.py",
-      "sha256": "805822ae2914cffa2375a0ae095ccf9d3ab0ee8f2e83a4e1b2a7792160501779"
+      "sha256": "f43a7d562db2c785d561d341d79b16138f99ab115bfd4ee1d36562a3a3e30195"
     },
     {
       "path": "tools/check-learning.py",

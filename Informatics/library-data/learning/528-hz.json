@@ -612,7 +612,7 @@
     "streamId": "485d250a2fcba20e8eb31bbe3b358221",
     "streamBase": "https://customer-1vpwglz3v6fiyaas.cloudflarestream.com/485d250a2fcba20e8eb31bbe3b358221",
     "durationSeconds": 34.96,
-    "presentation": "Original full field and original sequence with its original soundtrack. Looping presentation with sound on/off and volume controls. Branding is outside the experimental image. No 528 Hz-specific stimulus is claimed.",
-    "audio": "Original YouTube audio track, restored without processing; user-controlled sound and volume."
+    "presentation": "Original full field and original sequence with its original soundtrack. Looping presentation with sound on/off and pause controls. Branding is outside the experimental image. No 528 Hz-specific stimulus is claimed.",
+    "audio": "Original YouTube audio track, restored without processing; one sound icon toggles it on and off."
   }
 }
