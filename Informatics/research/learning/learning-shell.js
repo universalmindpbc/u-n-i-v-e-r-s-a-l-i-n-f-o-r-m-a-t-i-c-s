@@ -4,6 +4,7 @@
   let owner;
   try {if(parent.PortalRoutes&&parent.document.querySelector('#experience'))owner=parent;}catch{}
   if(!owner)return;
+  document.documentElement.classList.add('learning-embedded');
   document.addEventListener('click',event=>{
     const link=event.target.closest('a[href]');
     if(!link||event.defaultPrevented||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||link.target==='_blank'||link.hasAttribute('download')||link.getAttribute('href').startsWith('#'))return;
