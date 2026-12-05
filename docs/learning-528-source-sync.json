@@ -3,7 +3,7 @@
   "integratedRepository": "universalmindpbc/universal-mind-website",
   "integratedBaseCommit": "55cea3a8a8759baec05bb69a72be013f9f42188e",
   "deploymentSource": "Integrated Universal Mind repository; existing Panthur staging workflow.",
-  "scope": "Learning 001 source, persistent fullscreen routing and original soundtrack with one icon-only sound toggle.",
+  "scope": "Learning 001 source, persistent fullscreen routing, original soundtrack with one icon-only sound toggle, and the shared full-page video background with individual reading panels.",
   "files": [
     {
       "path": "Informatics/library-data/528hz-research-register.json",
@@ -47,15 +47,15 @@
     },
     {
       "path": "Informatics/research/learning/528-hz/index.html",
-      "sha256": "9865e7d475198c14359dac1ffc7b0fd1a3b050b3988f26fe1d57873bbd024f3d"
+      "sha256": "f17e57f5081fdb12ef35f4171865e289022b939cbcc6c1f46a08a9289567435f"
     },
     {
       "path": "Informatics/research/learning/index.html",
-      "sha256": "fe4b2e7d3002c1e9200cd1e5df47a683541cf46b02b9db0ac3db29726cb9d9a8"
+      "sha256": "0199168bf1f027fa8f6fc8b49e9542a3ddfffe81d5909a0c330885d15466a0a1"
     },
     {
       "path": "Informatics/research/learning/learning.css",
-      "sha256": "96da0f6003297a887cc65cc1fc675af73001d8a891f0c290e3ab6b5c06fd4d6d"
+      "sha256": "71095fba5ede84977536b4fa75bd776cb744357092aa6dcdbdddb48f4b6fd6f2"
     },
     {
       "path": "Informatics/research/learning/learning.js",
@@ -67,7 +67,7 @@
     },
     {
       "path": "tools/build-learning.py",
-      "sha256": "f43a7d562db2c785d561d341d79b16138f99ab115bfd4ee1d36562a3a3e30195"
+      "sha256": "43e808b939fe6bb39237a2f9eb3259261ce4e75a049c3f21c90d87827d72dbc1"
     },
     {
       "path": "tools/check-learning.py",
