@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-05",
+  "integratedRepository": "universalmindpbc/universal-mind-website",
+  "integratedBaseCommit": "55cea3a8a8759baec05bb69a72be013f9f42188e",
+  "deploymentSource": "Integrated Universal Mind repository; existing Panthur staging workflow.",
+  "scope": "Learning 001 source, persistent fullscreen routing, original soundtrack with one icon-only sound toggle, and the shared full-page video background with individual reading panels.",
+  "files": [
+    {
+      "path": "Informatics/library-data/528hz-research-register.json",
+      "sha256": "632fd201b43d772d6bcb063e78227730b796993194e2d5f4c2e62273d95cc848"
+    },
+    {
+      "path": "Informatics/library-data/learning/528-hz.csv",
+      "sha256": "b01b19cad1ae065fb94d9b4776e495a167a1171a565ed6b21b80c19356a66f73"
+    },
+    {
+      "path": "Informatics/library-data/learning/528-hz.json",
+      "sha256": "990f70ece3a0b84a28c2ed9319927dee0bf706dd301a7c1f03cf08229d38531f"
+    },
+    {
+      "path": "Informatics/library-data/learning/index.json",
+      "sha256": "10e76f34153bad5fd5d439ebb0217c873dc9f8c1810ce73128ee6d1f0540fa0e"
+    },
+    {
+      "path": "Informatics/library-data/library.json",
+      "sha256": "cc99bff2d65215bb7afc44375735c1f6eec3a7fce886d7c2a31aa31e1cb48343"
+    },
+    {
+      "path": "Informatics/library-data/sound-edition.json",
+      "sha256": "af9c9833567ac07035c356adae187071c3583acb0551469428e7ae03480cc3ec"
+    },
+    {
+      "path": "Informatics/library-theme.js",
+      "sha256": "43c72255264e4b0079ceb79e8f8784022d338baef2aaafcf5cfae1b848db74cc"
+    },
+    {
+      "path": "Informatics/library.css",
+      "sha256": "d1fe054d70916d00b7c8a2545d8b5603498a121c6e18e48ec5a58219f513863c"
+    },
+    {
+      "path": "Informatics/library.html",
+      "sha256": "5aa0144e8366bcb5c4532a0b1e536598d384f3f800f83a01f05e196df7bbb1e6"
+    },
+    {
+      "path": "Informatics/library.js",
+      "sha256": "ecec1bdb0632d76644ff9fefc609956e4a5ced440885fab8b3ee87e9e278bd35"
+    },
+    {
+      "path": "Informatics/research/learning/528-hz/index.html",
+      "sha256": "f17e57f5081fdb12ef35f4171865e289022b939cbcc6c1f46a08a9289567435f"
+    },
+    {
+      "path": "Informatics/research/learning/index.html",
+      "sha256": "0199168bf1f027fa8f6fc8b49e9542a3ddfffe81d5909a0c330885d15466a0a1"
+    },
+    {
+      "path": "Informatics/research/learning/learning.css",
+      "sha256": "71095fba5ede84977536b4fa75bd776cb744357092aa6dcdbdddb48f4b6fd6f2"
+    },
+    {
+      "path": "Informatics/research/learning/learning.js",
+      "sha256": "80182914c0b2f00584dde1be2191ed9139fef87f7876516bb9f08d4971411b39"
+    },
+    {
+      "path": "cloudflare/informatics-sound528-knowledge.js",
+      "sha256": "a36931a9e2864205be4d1f70d352d1b81f92d92320d6ba62182b1882f82c1fad"
+    },
+    {
+      "path": "tools/build-learning.py",
+      "sha256": "43e808b939fe6bb39237a2f9eb3259261ce4e75a049c3f21c90d87827d72dbc1"
+    },
+    {
+      "path": "tools/check-learning.py",
+      "sha256": "8e9fefc0b1f481ca0a224049c402dbc70212e48945aa34e9469c486ac829e202"
+    },
+    {
+      "path": "Informatics/.htaccess",
+      "sha256": "aaf8270b54a872425e09c319ad3c22ab03b5e9d1f9f70019f808350319fe11b2"
+    },
+    {
+      "path": "Informatics/app.js",
+      "sha256": "0ea3dc50f859b248ded5d3d991a3dae6a9607e4eca5f0bc32200d9a1741cfb81"
+    },
+    {
+      "path": "Informatics/shared-experience.js",
+      "sha256": "7aa6e08b2a30e280003cffa52434a4a5dadbf43027fa3bd3a9c7b132148e8e12"
+    },
+    {
+      "path": "Informatics/learning-reader.php",
+      "sha256": "1c17fa0a4eb2fac810ed4f9ecf8a8838707281bb788e15e35885ac4fe6fc9296"
+    },
+    {
+      "path": "Informatics/research/learning/learning-shell.js",
+      "sha256": "a8e647229660957f2dbb392a1be05a6a36d46bc968a1a6a8d9c44fdda44ffd34"
+    },
+    {
+      "path": "site-navigation/runtime.js",
+      "sha256": "fb88b8a7730c81e8e5682209fe2848b41f1ccc36580bb358bf302168b6f37244"
+    },
+    {
+      "path": "site-navigation/routes.js",
+      "sha256": "2fcbddbeb7b6f07cc54a95660a2bebaaaaa15564ee219ece2f985fdf91a5e5d4"
+    }
+  ],
+  "reviewedAt": "2026-12-05"
+}

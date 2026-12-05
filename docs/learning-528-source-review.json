@@ -1,0 +1,115 @@
+{
+  "reviewedAt": "2026-12-05",
+  "sourceBaseCommit": "55cea3a8a8759baec05bb69a72be013f9f42188e",
+  "productionAuthorized": false,
+  "records": [
+    {
+      "id": "src-ae3dc0d94fef",
+      "short": "Akimoto et al. · 2018",
+      "sourceLabel": "Original full text · Results 3.1; Figures 2 and 4",
+      "sourceURL": "https://www.scirp.org/journal/paperinformation?paperid=87146",
+      "population": "9 healthy adults",
+      "limitation": "Within-condition changes do not establish superiority over 440 Hz. Salivary oxytocin does not measure OXTR expression or felt connection. Nine participants; short follow-up."
+    },
+    {
+      "id": "sound528-bozok2026",
+      "short": "Bozok et al. · 2026",
+      "sourceLabel": "Original full text · Tables 1 and 2",
+      "sourceURL": "https://onlinelibrary.wiley.com/doi/10.1002/brb3.71452",
+      "population": "162 young adults · 54 per group",
+      "limitation": "Salivary biomarkers do not establish brain neuroplasticity. Audio calibration, masking and baseline sampling are unclear. The abstract and BDNF table differ."
+    },
+    {
+      "id": "sound528-khalisha2026",
+      "short": "Khalisha et al. · 2026",
+      "sourceLabel": "IEEE publisher abstract · acoustic details from supplied Scholar Labs screenshot",
+      "sourceURL": "https://ieeexplore.ieee.org/abstract/document/11567273",
+      "population": "Adolescents · participant count unverified",
+      "limitation": "Full text not accessed. Allocation, absolute scores and significance are unverified. Acoustic details remain provisional. These percentages do not establish differences between groups or isolate 528 Hz."
+    },
+    {
+      "id": "hsi-c2e2e55e945231",
+      "short": "Bhoot et al. · 2025",
+      "sourceLabel": "Original full text · Tables 1–4",
+      "sourceURL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12700779/",
+      "population": "60 patients with hypertension · 55 completed",
+      "limitation": "Chanting, music and frequency are not separated by a matched audio comparison. Five participants were lost to follow-up. Multiple analyses give different results."
+    },
+    {
+      "id": "sound528-ravikumar2026",
+      "short": "Ravikumar et al. · 2026",
+      "sourceLabel": "Original full text · Tables 2 and 3",
+      "sourceURL": "https://assets.cureus.com/uploads/original_article/pdf/465976/20260903-1742260-urf4g2.pdf",
+      "population": "100 adults · 50 per group",
+      "limitation": "In-person groups, instruments, equipment and home practice differed from the remote comparator. A frequency-specific effect cannot be separated. Follow-up lasted four weeks."
+    },
+    {
+      "id": "sound528-heti2024",
+      "short": "Heti & Yeshaswini · 2024",
+      "sourceLabel": "Original publisher PDF · Tables 3, 4 and 6; verified 5 December 2026",
+      "sourceURL": "https://veterinaria.org/index.php/REDVET/article/download/787/500/",
+      "population": "48 analysed · 24 per group",
+      "limitation": "Participant flow, outlier handling and several statistical descriptions are inconsistent. The percentages describe scale-score means, not clinical recovery. No biomarker or sustained outcome was measured."
+    },
+    {
+      "id": "sound528-unhale2023",
+      "short": "Unhale et al. · 2023",
+      "sourceLabel": "Original full text · Tables 1, 2 and 8",
+      "sourceURL": "https://jazindia.com/index.php/jaz/article/download/3467/2917/5261",
+      "population": "57 participants · ages 17–20",
+      "limitation": "The allocation structure and frequency-specific physiology are unclear. Ratings have no meaningful ratio zero; they remain in points rather than percentages."
+    },
+    {
+      "id": "src-76124b78a2d9",
+      "short": "Babayi & Riazi · 2017",
+      "sourceLabel": "Original paper · Results and Figures 1–4; accessible PDF copy",
+      "sourceURL": "https://www.gesundheitszentrum-lahlundpartner.de/_files/ugd/03cc2d_c3a278d0189148b2bbc3d03fb5ec3e0b.pdf",
+      "population": "Cultured human astrocytes",
+      "limitation": "The paper uses inconsistent viability/death descriptions and denominators. Absolute values and exact p-values are not tabulated. Cell results do not establish human treatment or DNA repair."
+    },
+    {
+      "id": "pmid-30414050",
+      "short": "Babayi Daylari et al. · 2019",
+      "sourceLabel": "Publisher abstract · full methods behind access restriction",
+      "sourceURL": "https://link.springer.com/article/10.1007/s13258-018-0753-6",
+      "population": "Rats · count not verified from abstract",
+      "limitation": "No numerical effect size or exact p-value is available in the abstract. Animal outcomes cannot establish human benefit; 100 dB is an experimental condition, not listening guidance."
+    },
+    {
+      "id": "sound528-pomazan2023",
+      "short": "Pomazan · ICSIE 2023",
+      "sourceLabel": "Author-uploaded original full text · Tables 1–2 and Results",
+      "sourceURL": "https://www.researchgate.net/publication/377686510_Instruments_for_sound_therapy_vs_music_therapy_for_teenager%27s_emotional_development",
+      "population": "28 teenagers · 8 sound, 10 music, 10 control",
+      "limitation": "Only eight received sound therapy. The conceptual 528 Hz mapping does not verify a delivered 528 Hz tone. Its gland-frequency explanations are not validated by these outcomes."
+    },
+    {
+      "id": "src-aecb8b44badd",
+      "short": "Howes · NASA · 1976",
+      "sourceLabel": "Original NASA technical memorandum · coding proposal and pitch comparison",
+      "sourceURL": "https://ntrs.nasa.gov/citations/19760013713",
+      "population": "Analysis of neural and psychophysical evidence",
+      "limitation": "A model of hearing does not demonstrate a stress, hormonal or treatment effect. No therapeutic effect size applies."
+    },
+    {
+      "id": "sound528-feneberg2020",
+      "short": "Feneberg et al. · 2020",
+      "sourceLabel": "Original full text · frequency rationale and protocol",
+      "sourceURL": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2020.518316/full",
+      "population": "90 planned participants · 30 per arm",
+      "limitation": "This publication is a protocol and reports no completed outcomes. Its filtering approach is not a specified 528 Hz treatment arm."
+    }
+  ],
+  "verificationNotes": [
+    "Khalisha: indexed IEEE publisher abstract gives board game 22.3%, sound 26.6%, combined 24.5%. User Scholar Labs screenshot supplies provisional 528/639 Hz carrier centres. No full-text access or human sample count asserted. CNN image counts are not participant counts.",
+    "Akimoto: Figure 2 original PDF visually checked; cortisol axis prints µg/ml, preserved as µg/mL without converting units. Cortisol time labels were shifted by the authors. Figure captions give SE, not SD. Text values used; no values digitised from bars.",
+    "Bozok: mean values from Table 1; percentages descriptive, rank-based omnibus and Dunn comparisons explicitly separated. BDNF vs no-music and Stroop are null findings.",
+    "Heti: original publisher PDF downloaded; Tables 3–6 checked. Table 3 raw means and Table 6 reported change scores retained separately (rounding differs).",
+    "Cell paper: only approximate reported cell-death reduction, no invented absolute means; figure/text ambiguity retained.",
+    "Cymatics references were investigated and excluded from the module: the reviewed apparatus-dependent patterns provide no demonstrated mapping to cochlear or other physiological geometry."
+  ],
+  "sourceFileHashes": {
+    "heti.pdf": "a1b92e768636e69e401d9bd97b2e8669e57257b3f1eb08341ed6783f115be0be",
+    "akimoto.pdf": "cfa4dfa2bdc59bc67ce92d5a83ebb3cdde827945e774e81e9703250736571234"
+  }
+}
