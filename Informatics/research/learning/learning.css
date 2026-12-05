@@ -31,3 +31,11 @@ body{isolation:isolate}
 /* Preserve the existing white/black layout after grouping the video panels. */
 :root:not([data-reading-background=video]) .evidence-guide>.section-intro,:root:not([data-reading-background=video]) .future-section>.section-intro{max-width:none;margin-bottom:0}
 @media(max-width:700px){:root[data-reading-background=video] .hero-facts{gap:12px;padding:22px 18px}:root[data-reading-background=video] .hero-facts strong{font-size:22px}:root[data-reading-background=video] .module-hero h1{font-size:clamp(80px,25vw,125px)}:root[data-reading-background=video] .library-hero h1{font-size:clamp(42px,12vw,67px)}:root[data-reading-background=video] .section-intro h2{font-size:clamp(29px,9vw,39px)}:root[data-reading-background=video] .library-section-heading p{margin-top:10px}:root[data-reading-background=video] .tuning{gap:0}}
+
+/* The shared Informatics shell owns the masthead. Learning retains its toolbar. */
+:is(.learning-embedded,.embedded) .site-head>.wordmark{display:none}
+:is(.learning-embedded,.embedded) .site-head{min-height:64px;padding:10px clamp(16px,4.2vw,72px);gap:12px 16px;justify-content:space-between}
+:is(.learning-embedded,.embedded) .site-head nav{margin-left:0;gap:16px}
+:is(.learning-embedded,.embedded) .site-head nav a{display:inline-flex;align-items:center;min-height:44px}
+:is(.learning-embedded,.embedded) .site-head .background-control{margin-left:auto}
+@media(max-width:360px){:is(.learning-embedded,.embedded) .site-head{padding-inline:12px;gap:8px}:is(.learning-embedded,.embedded) .site-head nav{gap:12px;font-size:13px}}

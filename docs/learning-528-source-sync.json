@@ -1,9 +1,9 @@
 {
   "date": "2026-12-05",
   "integratedRepository": "universalmindpbc/universal-mind-website",
-  "integratedBaseCommit": "55cea3a8a8759baec05bb69a72be013f9f42188e",
+  "integratedBaseCommit": "85325b2fa2fc0bdf13af0fe781ba9a53b44862d1",
   "deploymentSource": "Integrated Universal Mind repository; existing Panthur staging workflow.",
-  "scope": "Learning 001 source, persistent fullscreen routing, original soundtrack with one icon-only sound toggle, and the shared full-page video background with individual reading panels.",
+  "scope": "Learning 001 source, persistent fullscreen routing, original soundtrack with one icon-only sound toggle, and the shared full-page video background with individual reading panels. Embedded Learning uses the shared Informatics masthead and a compact navigation toolbar; standalone branding remains.",
   "files": [
     {
       "path": "Informatics/library-data/528hz-research-register.json",
@@ -47,15 +47,15 @@
     },
     {
       "path": "Informatics/research/learning/528-hz/index.html",
-      "sha256": "f17e57f5081fdb12ef35f4171865e289022b939cbcc6c1f46a08a9289567435f"
+      "sha256": "0134a6ef60f6e493239b3236e4049b268ba8c14d22018da0ec5ac9ef36d95005"
     },
     {
       "path": "Informatics/research/learning/index.html",
-      "sha256": "0199168bf1f027fa8f6fc8b49e9542a3ddfffe81d5909a0c330885d15466a0a1"
+      "sha256": "1112d7edd142611abf7b901e628f205ef0f223f9461827c1e3b4d074e6aaf4c7"
     },
     {
       "path": "Informatics/research/learning/learning.css",
-      "sha256": "71095fba5ede84977536b4fa75bd776cb744357092aa6dcdbdddb48f4b6fd6f2"
+      "sha256": "1e6ca991c14a04afdd2789f5478a5ba3d560d4888c97a0c820871078fa220c28"
     },
     {
       "path": "Informatics/research/learning/learning.js",
@@ -67,7 +67,7 @@
     },
     {
       "path": "tools/build-learning.py",
-      "sha256": "43e808b939fe6bb39237a2f9eb3259261ce4e75a049c3f21c90d87827d72dbc1"
+      "sha256": "02cb95ee88ada0612489ef0b3df9a35604db2ca4edbc9e77bf415b307668ad7e"
     },
     {
       "path": "tools/check-learning.py",
@@ -91,7 +91,7 @@
     },
     {
       "path": "Informatics/research/learning/learning-shell.js",
-      "sha256": "a8e647229660957f2dbb392a1be05a6a36d46bc968a1a6a8d9c44fdda44ffd34"
+      "sha256": "dadc861095f4b3c7174028a2ca813f2a222ba017b37248dc946d6dbfbd86b750"
     },
     {
       "path": "site-navigation/runtime.js",
