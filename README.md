@@ -2,7 +2,7 @@
 
 A bioinformatics research portal exploring mathematical sequences, molecular systems, computational models and evidence-linked research for mental health.
 
-**Founder and maintainer:** Ben Korbel<br>
+**Founder and maintainer:** [Ben Korbel](https://universalmind.tv/ben-korbel/)<br>
 **Copyright holder:** Universal Mind TV, Public Benefit Corporation<br>
 **Website:** [universalmind.tv/informatics/](https://universalmind.tv/informatics/)<br>
 **Proofing environment:** [staging.universalmind.tv/informatics/](https://staging.universalmind.tv/informatics/)
